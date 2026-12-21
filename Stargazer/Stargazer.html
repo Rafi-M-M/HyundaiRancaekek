@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kenali Hyundai STARGAZER Cartenz: pilihan trim Trend hingga Prime HSS, fitur keselamatan, kenyamanan, dan spesifikasi lengkap berdasarkan brosur.">
+    <title>Hyundai STARGAZER Cartenz | Hyundai Rancaekek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../home.css">
+    <style>
+        :root {
+            --sg-navy: #062d59;
+            --sg-blue: #00a6c8;
+            --sg-ink: #17191c;
+            --sg-muted: #69717a;
+            --sg-pale: #f3f5f7;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { color: var(--sg-ink); background: #fff; }
+        .navbar.navbar-over-carousel { background: rgba(8, 24, 42, .78) !important; backdrop-filter: blur(12px); }
+        .navbar { transition: background-color .25s ease, backdrop-filter .25s ease; }
+        .sg-hero {
+            position: relative;
+            height: min(790px, 92vh);
+            min-height: 560px;
+            overflow: hidden;
+            color: #fff;
+        }
+        .sg-hero .carousel-inner,
+        .sg-hero .carousel-item { height: 100%; }
+        .sg-hero .carousel-item { position: relative; }
+        .sg-hero .carousel-item::after {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgba(4, 17, 30, .78), rgba(4, 17, 30, .34) 65%, rgba(4, 17, 30, .12)),
+                linear-gradient(0deg, rgba(4, 17, 30, .38), transparent 55%);
+            content: "";
+        }
+        .sg-hero .carousel-item img { width: 100%; height: 100%; object-fit: cover; object-position: center 54%; }
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            z-index: 2;
+            width: 100%;
+            padding-top: 4rem;
+            padding-bottom: 5rem;
+            transform: translate(-50%, -50%);
+        }
+        .hero-content .btn { pointer-events: auto; }
+        .sg-hero .carousel-indicators { z-index: 3; margin-bottom: 1.25rem; }
+        .sg-hero .carousel-indicators [data-bs-target] {
+            width: 2rem;
+            height: .22rem;
+            margin: 0 .25rem;
+            border: 0;
+            border-radius: 1rem;
+            background-color: rgba(255, 255, 255, .62);
+        }
+        .sg-hero .carousel-indicators .active { background-color: #fff; }
+        .sg-hero .carousel-control-prev,
+        .sg-hero .carousel-control-next { z-index: 3; width: 8%; }
+        .hero-kicker, .section-kicker {
+            color: var(--sg-blue);
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+        .sg-hero h1,
+        .sg-hero h2 {
+            max-width: 760px;
+            margin: .6rem 0 1rem;
+            font-size: clamp(3.2rem, 8vw, 6.8rem);
+            font-weight: 800;
+            letter-spacing: -.06em;
+            line-height: .96;
+        }
+        .sg-hero p { max-width: 650px; color: rgba(255,255,255,.82); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.7; }
+        .btn-sg {
+            --bs-btn-color: #fff;
+            --bs-btn-bg: var(--sg-blue);
+            --bs-btn-border-color: var(--sg-blue);
+            --bs-btn-hover-color: #fff;
+            --bs-btn-hover-bg: #0788a5;
+            --bs-btn-hover-border-color: #0788a5;
+            --bs-btn-padding-x: 1.25rem;
+            --bs-btn-padding-y: .8rem;
+            font-weight: 700;
+        }
+        .btn-sg-outline { color: #fff; border-color: rgba(255,255,255,.65); font-weight: 700; }
+        .btn-sg-outline:hover { color: var(--sg-navy); background: #fff; border-color: #fff; }
+        .sg-section { padding: clamp(3.5rem, 7vw, 6rem) 0; scroll-margin-top: 84px; }
+        .sg-section.bg-soft { background: var(--sg-pale); }
+        .section-heading { max-width: 800px; margin: 0 auto 2.7rem; text-align: center; }
+        .section-heading h2 { margin: .55rem 0 .8rem; font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 800; letter-spacing: -.045em; }
+        .section-heading p { margin: 0; color: var(--sg-muted); font-size: 1.05rem; line-height: 1.75; }
+        .quick-specs { position: relative; z-index: 2; margin-top: -44px; }
+        .quick-specs-inner { padding: 1.5rem; border: 1px solid rgba(9,36,66,.08); border-radius: 1.25rem; background: #fff; box-shadow: 0 18px 50px rgba(6,27,49,.12); }
+        .quick-spec { height: 100%; padding: .5rem 1rem; border-right: 1px solid #e8ebee; }
+        .quick-spec:last-child { border: 0; }
+        .quick-spec i { color: var(--sg-blue); font-size: 1.35rem; }
+        .quick-spec strong { display: block; margin-top: .55rem; font-size: 1.05rem; }
+        .quick-spec span { color: var(--sg-muted); font-size: .85rem; }
+        .info-card, .trim-card, .benefit-card { height: 100%; border: 1px solid #e5e9ed; border-radius: 1rem; background: #fff; }
+        .info-card { padding: 1.6rem; }
+        .info-icon { display: grid; width: 3rem; height: 3rem; place-items: center; margin-bottom: 1rem; border-radius: .9rem; color: var(--sg-navy); background: #e8f5f8; font-size: 1.35rem; }
+        .info-card h3 { font-size: 1.1rem; font-weight: 800; }
+        .info-card p { margin: 0; color: var(--sg-muted); line-height: 1.65; }
+        .trim-card { overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+        .trim-card:hover { transform: translateY(-4px); box-shadow: 0 16px 35px rgba(13,35,57,.1); }
+        .trim-card-head { min-height: 135px; padding: 1.4rem; color: #fff; background: linear-gradient(135deg, #0b3158, #17649a); }
+        .trim-card-head.top { background: linear-gradient(135deg, #101c28, #127c99); }
+        .trim-card-head h3 { margin: .4rem 0 .2rem; font-size: 1.55rem; font-weight: 800; }
+        .trim-card-head p { margin: 0; color: rgba(255,255,255,.8); font-size: .9rem; }
+        .trim-card .card-body { padding: 1.35rem; }
+        .trim-card .card-body p { min-height: 4.5rem; color: var(--sg-muted); line-height: 1.6; }
+        .trim-label { color: rgba(255,255,255,.7); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+        .table-shell { overflow: hidden; border: 1px solid #e3e7eb; border-radius: 1rem; background: #fff; box-shadow: 0 8px 26px rgba(15,36,57,.04); }
+        .sg-table { min-width: 950px; margin: 0; }
+        .sg-table thead th { position: sticky; top: 0; z-index: 1; padding: .9rem .75rem; color: #fff; background: var(--sg-navy); font-size: .82rem; white-space: nowrap; }
+        .sg-table td, .sg-table th { padding: .72rem .75rem; vertical-align: middle; }
+        .sg-table tbody th { min-width: 245px; font-weight: 600; }
+        .sg-table td { min-width: 105px; text-align: center; }
+        .sg-table .category-row th { padding: .65rem .75rem; color: var(--sg-navy); background: #eaf0f5; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; }
+        .yes { color: #087c61; font-weight: 800; }
+        .no { color: #aab1b8; }
+        .value { color: #37424c; font-size: .82rem; line-height: 1.45; }
+        .data-note { padding: 1rem 1.2rem; border-left: 4px solid var(--sg-blue); border-radius: .5rem; color: #47515a; background: #eef8fa; font-size: .9rem; line-height: 1.6; }
+        .benefit-card { padding: 1.75rem; color: #fff; background: linear-gradient(145deg, #092d54, #0b5782); }
+        .benefit-card i { color: #63d3e6; font-size: 1.8rem; }
+        .benefit-card h3 { margin: 1rem 0 .35rem; font-size: 1.2rem; font-weight: 700; }
+        .benefit-card strong { display: block; font-size: 1.6rem; }
+        .benefit-card p { margin: .5rem 0 0; color: rgba(255,255,255,.78); font-size: .9rem; }
+        .sg-footer { padding: 2.5rem 0; color: #d7e0e8; background: #101c28; }
+        .sg-footer a { color: #fff; }
+        @media (max-width: 767.98px) {
+            .sg-hero { height: min(700px, 88vh); min-height: 580px; }
+            .sg-hero .carousel-item img { object-position: 58% center; }
+            .hero-content { top: 47%; padding-right: 2.75rem; padding-left: 2.75rem; }
+            .sg-hero h1,
+            .sg-hero h2 { font-size: clamp(2.5rem, 10vw, 3.8rem); }
+            .sg-hero .carousel-control-prev,
+            .sg-hero .carousel-control-next { width: 12%; }
+            .quick-spec { padding: .7rem; border: 0; }
+            .sg-table thead th { position: static; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition-duration: .01ms !important; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigasi situs: tautan utama tetap mengikuti struktur website Hyundai Rancaekek. -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navigasi utama">
+        <div class="container">
+            <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama">
+                <span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sg btn-sm" href="../Contact.html">Minta Penawaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Carousel hero: tiap gambar memiliki judul, keterangan, dan CTA masing-masing. -->
+        <section class="carousel slide sg-hero" id="beranda" data-bs-ride="carousel" data-bs-interval="6000"
+            aria-label="Galeri STARGAZER Cartenz">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="STARGAZER Cartenz tampak depan"></button>
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="1"
+                    aria-label="STARGAZER Cartenz tampak samping"></button>
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="2"
+                    aria-label="STARGAZER Cartenz tampak belakang"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/stargazer-cartenz/exterior/Front.jpg"
+                        alt="Tampak depan Hyundai STARGAZER Cartenz">
+                    <div class="container hero-content">
+                        <span class="hero-kicker">Dibuat untuk jalanan Indonesia</span>
+                        <h1 id="hero-title">STARGAZER<br>Cartenz</h1>
+                        <p>Desain modern dan karakter berkelas siap menemani setiap perjalanan keluarga Anda.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-sg" href="#varian">Jelajahi Varian <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                            <a class="btn btn-sg-outline" href="../Contact.html">Hubungi Dealer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/stargazer-cartenz/exterior/Samping.jpg"
+                        alt="Tampak samping Hyundai STARGAZER Cartenz" loading="lazy">
+                    <div class="container hero-content">
+                        <span class="hero-kicker">Ruang untuk semua cerita</span>
+                        <h2>Nyaman di setiap<br>perjalanan</h2>
+                        <p>Kabin lapang dan kompartemen multifungsi membuat perjalanan bersama keluarga lebih menyenangkan.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-sg" href="#desain">Lihat Kenyamanan <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                            <a class="btn btn-sg-outline" href="../Contact.html">Hubungi Dealer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/stargazer-cartenz/exterior/Rear.jpg"
+                        alt="Tampak belakang Hyundai STARGAZER Cartenz" loading="lazy">
+                    <div class="container hero-content">
+                        <span class="hero-kicker">Teknologi cerdas</span>
+                        <h2>Perjalanan lebih<br>tenang</h2>
+                        <p>Nikmati fitur konektivitas dan teknologi bantuan pengemudi yang tersedia pada varian terpilih.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-sg" href="#teknologi">Jelajahi Teknologi <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                            <a class="btn btn-sg-outline" href="../Contact.html">Hubungi Dealer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#beranda" data-bs-slide="prev"
+                aria-label="Gambar sebelumnya">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#beranda" data-bs-slide="next"
+                aria-label="Gambar berikutnya">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </section>
+
+        <!-- Ringkasan: data utama yang dirangkum dari halaman spesifikasi brosur. -->
+        <div class="container quick-specs" aria-label="Ringkasan STARGAZER Cartenz">
+            <div class="quick-specs-inner">
+                <div class="row g-2">
+                    <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-speedometer2" aria-hidden="true"></i><strong>115 PS</strong><span>Tenaga maksimum</span></div></div>
+                    <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i><strong>6MT / IVT</strong><span>Pilihan transmisi</span></div></div>
+                    <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i><strong>7 penumpang</strong><span>MPV untuk perjalanan bersama</span></div></div>
+                    <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-shield-check" aria-hidden="true"></i><strong>Hyundai SmartSense</strong><span>Tersedia pada tipe HSS</span></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Varian: enam pilihan trim dan pembeda utamanya mengikuti brosur Cartenz. -->
+        <section class="sg-section" id="varian">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Pilihan STARGAZER Cartenz</span>
+                    <h2>Enam varian, satu perjalanan yang lebih nyaman.</h2>
+                    <p>Pilih dari Trend, Style, Smart, Smart HSS, Prime, hingga Prime HSS. Perbedaan perlengkapan dapat dilihat pada matriks equipment.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">01 · Essential</span><h3>Trend</h3><p>Fungsional untuk kebutuhan harian</p></div><div class="card-body"><p>Headlamp bi-function projector halogen, roda alloy 16 inci, dan pilihan transmisi manual.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">02 · Comfort</span><h3>Style</h3><p>Fitur kenyamanan lebih lengkap</p></div><div class="card-body"><p>Headlamp MFR LED, lampu DRL LED, TPMS, dan pilihan kursi captain seat sebagai opsi.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">03 · Connected</span><h3>Smart</h3><p>Teknologi untuk keseharian</p></div><div class="card-body"><p>Layar TFT 10,25 inci, built-in navigation, TPMS, dan roda 17 inci diamond cut.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head top"><span class="trim-label">04 · Smart Safety</span><h3>Smart HSS</h3><p>Hyundai SmartSense untuk dukungan berkendara</p></div><div class="card-body"><p>Fitur SmartSense, PDW depan dan belakang, serta pilihan kursi captain seat sebagai opsi.</p><a class="btn btn-outline-dark w-100" href="#smartsense">Lihat fitur keselamatan</a></div></article></div>
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">05 · Premium</span><h3>Prime</h3><p>Kenyamanan kabin lebih berkelas</p></div><div class="card-body"><p>Enam airbags, jok cloth dan artificial leather, ambient mood lighting, dan wireless charger.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                    <div class="col-sm-6 col-lg-4"><article class="card trim-card"><div class="trim-card-head top"><span class="trim-label">06 · Premium Safety</span><h3>Prime HSS</h3><p>Kelengkapan premium dan SmartSense</p></div><div class="card-body"><p>Perpaduan fitur Prime dengan Hyundai SmartSense, EPB with auto hold, dan interior beige.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Desain dan kenyamanan: fitur kabin serta eksterior utama STARGAZER Cartenz. -->
+        <section class="sg-section bg-soft" id="desain">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Desain &amp; kenyamanan</span>
+                    <h2>Makin nyaman, perjalanan jadi tenang.</h2>
+                    <p>Ruang untuk keluarga dan kompartemen multifungsi membuat setiap perjalanan terasa lebih praktis.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-lightbulb" aria-hidden="true"></i></div><h3>Pencahayaan LED</h3><p>Headlamp MFR LED tersedia mulai Style. LED front center position lamp dan DRL tersedia mulai Style.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-circle" aria-hidden="true"></i></div><h3>Roda dua pilihan</h3><p>Alloy wheel 16 inci untuk Trend dan Style; 17 inci diamond cut untuk Smart hingga Prime HSS.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-person-arms-up" aria-hidden="true"></i></div><h3>Captain seat opsional</h3><p>Kursi baris kedua dapat dipilih dalam konfigurasi bench atau captain seat sesuai varian dan paket.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-phone" aria-hidden="true"></i></div><h3>Ruang multifungsi</h3><p>Seatback table, center console armrest, dan wireless charging tersedia pada tipe tertentu.</p></article></div>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-6"><div class="p-4 p-lg-5 h-100 rounded-4 text-white" style="background:linear-gradient(135deg,#092d54,#0b5782)"><span class="section-kicker">Dimensi kabin</span><h3 class="h2 fw-bold mt-2">Siap membawa keluarga dan barang bawaan.</h3><p class="mb-0 text-white-50">Kapasitas bagasi VDA mencapai 585 liter di belakang baris kedua dan 185 liter di belakang baris ketiga.</p></div></div>
+                    <div class="col-lg-6"><div class="p-4 p-lg-5 h-100 rounded-4 bg-white border"><span class="section-kicker">Pilihan warna</span><h3 class="h3 fw-bold mt-2">Empat warna eksterior.</h3><p class="text-secondary mb-3">Titan Gray Metallic, Magnetic Silver Metallic, Creamy White Pearl, dan Midnight Black Pearl.</p><div class="d-flex gap-2"><span class="rounded-circle border" title="Titan Gray Metallic" style="width:2rem;height:2rem;background:#565a60"></span><span class="rounded-circle border" title="Magnetic Silver Metallic" style="width:2rem;height:2rem;background:#a5a8aa"></span><span class="rounded-circle border" title="Creamy White Pearl" style="width:2rem;height:2rem;background:#f2f1e9"></span><span class="rounded-circle border" title="Midnight Black Pearl" style="width:2rem;height:2rem;background:#17191c"></span></div><p class="small text-secondary mt-3 mb-0">Interior hitam; warna beige tersedia khusus Prime HSS. Tampilan warna dapat berbeda dari warna aktual.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teknologi: konektivitas, tampilan digital, dan fitur bantuan Hyundai SmartSense. -->
+        <section class="sg-section" id="teknologi">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Teknologi pintar</span>
+                    <h2>Lebih terhubung. Lebih percaya diri.</h2>
+                    <p>Fitur kenyamanan, navigasi, dan bantuan keselamatan mendukung pengemudi tanpa menggantikan kewaspadaan.</p>
+                </div>
+                <div class="row g-4 mb-5">
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-display" aria-hidden="true"></i></div><h3>Integrated display 10,25 inci</h3><p>Layar sentuh dan TFT color display 10,25 inci tersedia pada Smart, Smart HSS, Prime, dan Prime HSS.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-map" aria-hidden="true"></i></div><h3>Bluelink &amp; navigasi</h3><p>Hyundai Bluelink tersedia mulai Style; built-in navigation tersedia mulai Smart.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-broadcast" aria-hidden="true"></i></div><h3>TPMS &amp; wireless charging</h3><p>TPMS tersedia mulai Smart. Wireless smartphone charger tersedia pada Prime dan Prime HSS.</p></article></div>
+                </div>
+                <div id="smartsense" class="table-responsive table-shell">
+                    <table class="table table-striped align-middle sg-table">
+                        <caption class="caption-top px-3 pt-3 fw-bold text-dark">Hyundai SmartSense (HSS) — tersedia pada Smart HSS dan Prime HSS.</caption>
+                        <thead><tr><th scope="col">Fitur keselamatan aktif</th><th scope="col">Trend</th><th scope="col">Style</th><th scope="col">Smart</th><th scope="col">Smart HSS</th><th scope="col">Prime</th><th scope="col">Prime HSS</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Smart Cruise Control (SCC) with Stop &amp; Go</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Forward Collision-avoidance Assist (FCA)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Lane Following Assist (LFA)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Blind-spot Collision-avoidance Assist (BCA)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Lane Keeping Assist (LKA)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Rear Cross-traffic Collision-avoidance Assist (RCCA)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Safe Exit Warning (SEW), High Beam Assist (HBA), DAW with Leading Vehicle Departure Alert</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="data-note mt-3 mb-0">Sistem bantuan mengemudi hanya berfungsi sebagai pendukung. Pengemudi harus tetap waspada dan berhati-hati. Kinerja fitur dapat dipengaruhi kondisi jalan, cuaca, lingkungan, dan regulasi.</p>
+            </div>
+        </section>
+
+        <!-- Bluelink: kelompok layanan konektivitas sebagaimana dijelaskan pada brosur. -->
+        <section class="sg-section bg-soft" id="bluelink">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Hyundai Bluelink</span>
+                    <h2>Connect with your car.</h2>
+                    <p>Nikmati layanan gratis selama 3 tahun pertama. Terhubung dengan call center Hyundai 7×24 jam untuk bantuan darurat.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div><h3>Keamanan &amp; bantuan</h3><p>Auto Collision Notification, SOS/Emergency Assistance, Road Side Assistance, serta pelacakan dan notifikasi kendaraan.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-phone-vibrate" aria-hidden="true"></i></div><h3>Kendali jarak jauh</h3><p>Remote engine, kunci pintu, lampu dan klakson, climate control, windscreen defogger, serta voice command.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></div><h3>Keamanan perjalanan</h3><p>Geo-fence, speed dan time-fence notification, valet mode, serta engine idle notification.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i></div><h3>Kondisi kendaraan</h3><p>Vehicle status check, diagnostic report, driving information, vehicle health report, dan OTA software updates.</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipment: matriks perbandingan fitur penting keenam tipe pada brosur. -->
+        <section class="sg-section" id="equipment">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Equipment</span>
+                    <h2>Bandingkan kelengkapan.</h2>
+                    <p>Ringkasan kelengkapan STARGAZER Cartenz. Geser tabel ke samping pada layar kecil.</p>
+                </div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped sg-table">
+                        <thead><tr><th scope="col">Fitur</th><th scope="col">Trend</th><th scope="col">Style</th><th scope="col">Smart</th><th scope="col">Smart HSS</th><th scope="col">Prime</th><th scope="col">Prime HSS</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Eksterior</th></tr>
+                            <tr><th scope="row">Grille radiator</th><td class="value">Black</td><td class="value">Black</td><td class="value">Silver paint</td><td class="value">Silver paint</td><td class="value">Silver paint</td><td class="value">Silver paint</td></tr>
+                            <tr><th scope="row">Headlamp</th><td class="value">Bi-function projector halogen</td><td class="value">MFR LED</td><td class="value">MFR LED</td><td class="value">MFR LED</td><td class="value">MFR LED</td><td class="value">MFR LED</td></tr>
+                            <tr><th scope="row">LED front center position lamp &amp; DRL</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Spion luar dengan LED turn signal</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Pelipatan spion luar</th><td class="value">Manual</td><td class="value">Electric</td><td class="value">Electric</td><td class="value">Electric</td><td class="value">Electric</td><td class="value">Electric</td></tr>
+                            <tr><th scope="row">LED High Mount Stop Lamp (HMSL)</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Rear combination lamps</th><td class="value">LED</td><td class="value">LED</td><td class="value">LED</td><td class="value">LED</td><td class="value">LED</td><td class="value">LED</td></tr>
+                            <tr><th scope="row">Trim emblem</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Roof rails &amp; side skirt</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Rear wiper &amp; washer</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Roda</th><td class="value">16” alloy</td><td class="value">16” alloy</td><td class="value">17” diamond cut</td><td class="value">17” diamond cut</td><td class="value">17” diamond cut</td><td class="value">17” diamond cut</td></tr>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Interior &amp; kenyamanan</th></tr>
+                            <tr><th scope="row">TFT instrument cluster</th><td class="value">4,2”</td><td class="value">4,2”</td><td class="value">10,25”</td><td class="value">10,25”</td><td class="value">10,25”</td><td class="value">10,25”</td></tr>
+                            <tr><th scope="row">Material jok</th><td class="value">Cloth</td><td class="value">Cloth</td><td class="value">Cloth</td><td class="value">Cloth</td><td class="value">Cloth &amp; artificial leather</td><td class="value">Cloth &amp; artificial leather</td></tr>
+                            <tr><th scope="row">Ambient mood lighting</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Height-adjustable driver seat</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Pengaturan setir</th><td class="value">Tilt</td><td class="value">Tilt &amp; telescopic</td><td class="value">Tilt &amp; telescopic</td><td class="value">Tilt &amp; telescopic</td><td class="value">Tilt &amp; telescopic</td><td class="value">Tilt &amp; telescopic</td></tr>
+                            <tr><th scope="row">Drive Mode Select</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Full Automatic Temperature Control (FATC)</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Rear A/C system</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Kursi baris kedua</th><td class="value">Bench</td><td class="value">Bench / captain*</td><td class="value">Bench / captain*</td><td class="value">Bench / captain*</td><td class="value">Bench / captain*</td><td class="value">Bench / captain*</td></tr>
+                            <tr><th scope="row">2nd-row center armrest</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="value">Bench seat only</td><td class="value">Bench seat only</td></tr>
+                            <tr><th scope="row">Wireless charger, seatback table &amp; seatback pocket</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Push start button &amp; auto light control</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Remote engine start &amp; remote window control</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Front &amp; rear USB-C charging ports</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">12V power outlet</th><td class="value">Front console</td><td class="value">Front console &amp; luggage area</td><td class="value">Front console &amp; luggage area</td><td class="value">Front console &amp; luggage area</td><td class="value">Front console &amp; luggage area</td><td class="value">Front console &amp; luggage area</td></tr>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Infotainment &amp; keselamatan</th></tr>
+                            <tr><th scope="row">Infotainment display</th><td class="value">8”</td><td class="value">8”</td><td class="value">10,25”</td><td class="value">10,25”</td><td class="value">10,25”</td><td class="value">10,25”</td></tr>
+                            <tr><th scope="row">Bluelink</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Built-in navigation</th><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Audio system</th><td class="value">4 speaker</td><td class="value">4 speaker</td><td class="value">4 speaker</td><td class="value">4 speaker</td><td class="value">6 speaker</td><td class="value">6 speaker</td></tr>
+                            <tr><th scope="row">USB-A multimedia port</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Bluetooth hands-free, voice recognition &amp; steering audio control</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">ABS, ESS</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">BAS, ESC, HAC, VSM</th><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">TPMS</th><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Parking Distance Warning (PDW)</th><td class="value">—</td><td class="value">Reverse</td><td class="value">Reverse</td><td class="value">Reverse</td><td class="value">Forward / Reverse</td><td class="value">Forward / Reverse</td></tr>
+                            <tr><th scope="row">Airbags</th><td class="value">2</td><td class="value">2</td><td class="value">2</td><td class="value">2</td><td class="value">6</td><td class="value">6</td></tr>
+                            <tr><th scope="row">Seatbelt reminder, speed-sensing door lock &amp; impact-sensing unlock</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Child safety rear door lock &amp; ISOFIX</th><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Rear Occupant Alert</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th scope="row">Hyundai SmartSense</th><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">●</td><td class="no">—</td><td class="yes">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-secondary mt-3 mb-0">*Captain seat merupakan opsi. Kelengkapan dapat berbeda sesuai pilihan trim dan paket. PT Hyundai Motors Indonesia berhak mengubah spesifikasi tanpa pemberitahuan terlebih dahulu.</p>
+            </div>
+        </section>
+
+        <!-- Spesifikasi: data mesin, transmisi, dimensi, roda, dan kapasitas sesuai brosur. -->
+        <section class="sg-section bg-soft" id="spesifikasi">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Spesifikasi teknis</span>
+                    <h2>Performa untuk perjalanan keluarga.</h2>
+                    <p>Seluruh tipe STARGAZER Cartenz menggunakan mesin Smartstream G1.5 MPI dengan pilihan transmisi MT atau IVT sesuai tipe.</p>
+                </div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped align-middle sg-table">
+                        <thead><tr><th scope="col">Spesifikasi</th><th scope="col">Trend</th><th scope="col">Style</th><th scope="col">Smart</th><th scope="col">Smart HSS</th><th scope="col">Prime</th><th scope="col">Prime HSS</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Mesin &amp; transmisi</th></tr>
+                            <tr><th scope="row">Tipe mesin</th><td colspan="6" class="value">Smartstream G1.5 MPI Inline 4 cylinders</td></tr>
+                            <tr><th scope="row">Kapasitas mesin</th><td colspan="6">1.497 cc</td></tr>
+                            <tr><th scope="row">Tenaga maksimum</th><td colspan="6">84,4 kW (115 PS) / 6.300 rpm</td></tr>
+                            <tr><th scope="row">Torsi maksimum</th><td colspan="6">143,8 Nm (14,7 kgm) / 4.500 rpm</td></tr>
+                            <tr><th scope="row">Transmisi</th><td>6-speed MT</td><td colspan="5">IVT (tergantung tipe)</td></tr>
+                            <tr><th scope="row">Kemudi</th><td colspan="6">Column - Motor Driven Power Steering (C-MDPS)</td></tr>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Kaki-kaki &amp; kapasitas</th></tr>
+                            <tr><th scope="row">Suspensi depan / belakang</th><td colspan="6">MacPherson Strut / Coupled Torsion Beam Axle (CTBA)</td></tr>
+                            <tr><th scope="row">Rem depan</th><td colspan="6">15” ventilated disc</td></tr>
+                            <tr><th scope="row">Rem belakang</th><td colspan="2">9” drum</td><td colspan="4">14” solid disc</td></tr>
+                            <tr><th scope="row">Rem parkir</th><td colspan="2">Hand brake</td><td colspan="4">Electronic Parking Brake (EPB) with auto hold</td></tr>
+                            <tr><th scope="row">Ukuran roda</th><td colspan="2">6,5J × 16” alloy</td><td colspan="4">6,5J × 17” diamond cut alloy</td></tr>
+                            <tr><th scope="row">Ukuran ban</th><td colspan="2">205/55R16</td><td colspan="4">205/50R17</td></tr>
+                            <tr><th scope="row">Kapasitas bagasi VDA</th><td colspan="6">585 L (di belakang baris kedua) / 185 L (di belakang baris ketiga)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h4 fw-bold mt-5 mb-3">Rasio transmisi</h3>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped align-middle sg-table">
+                        <thead><tr><th scope="col">Rasio (:1)</th><th scope="col">6-speed manual</th><th scope="col">IVT</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">1st</th><td>3,615</td><td rowspan="6">2,680 – 0,385</td></tr>
+                            <tr><th scope="row">2nd</th><td>1,955</td></tr>
+                            <tr><th scope="row">3rd</th><td>1,286</td></tr>
+                            <tr><th scope="row">4th</th><td>0,971</td></tr>
+                            <tr><th scope="row">5th</th><td>0,774</td></tr>
+                            <tr><th scope="row">6th</th><td>0,639</td></tr>
+                            <tr><th scope="row">Reverse</th><td>3,700</td><td>2,822 – 1,822</td></tr>
+                            <tr><th scope="row">Final</th><td>4,882</td><td>6,483</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="row g-3 mt-4">
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Panjang</span><h3 class="display-6 fw-bold mt-2">4.575 mm</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Lebar</span><h3 class="display-6 fw-bold mt-2">1.780 mm</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Wheelbase</span><h3 class="display-6 fw-bold mt-2">2.780 mm</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Ground clearance</span><h3 class="display-6 fw-bold mt-2">205 mm</h3></div></div>
+                </div>
+                <p class="small text-secondary mt-3 mb-0">Tinggi keseluruhan 1.695 mm (roda 16”) atau 1.710 mm (roda 17”), termasuk roof rail. Data brosur dapat berubah setelah validasi dan tanpa pemberitahuan.</p>
+            </div>
+        </section>
+
+        <!-- Perlindungan: garansi, servis berkala, dan program kepemilikan dari brosur. -->
+        <section class="sg-section" id="perlindungan">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">myHyundaiCare</span>
+                    <h2>Perlindungan dari awal perjalanan.</h2>
+                    <p>Komitmen Hyundai untuk memberikan ketenangan selama kepemilikan STARGAZER Cartenz. Syarat dan ketentuan berlaku.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-shield-check" aria-hidden="true"></i><h3>Garansi kendaraan</h3><strong>4 tahun / 100.000 km</strong><p>Mana yang tercapai terlebih dahulu.</p></article></div>
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-tools" aria-hidden="true"></i><h3>Gratis servis berkala</h3><strong>4 tahun / 60.000 km</strong><p>Gratis jasa dan suku cadang servis berkala sesuai ketentuan.</p></article></div>
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-arrow-repeat" aria-hidden="true"></i><h3>Resale Value Guarantee</h3><strong>70%</strong><p>Trade-in benefit hingga Rp20 juta sesuai syarat dan ketentuan program.</p></article></div>
+                </div>
+                <div class="text-center mt-5">
+                    <h3 class="h4 fw-bold">Siap memilih STARGAZER Cartenz?</h3>
+                    <p class="text-secondary">Hubungi tim Hyundai Rancaekek untuk harga dan ketersediaan terbaru.</p>
+                    <a class="btn btn-sg" href="../Contact.html">Hubungi kami <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer: identitas dealer dan rujukan brosur sebagai sumber informasi kendaraan. -->
+    <footer class="sg-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div>
+                <strong>Hyundai Rancaekek</strong>
+                <div class="small">Informasi STARGAZER Cartenz dirangkum dari brosur Hyundai Motors Indonesia, November 2026.</div>
+            </div>
+            <div class="small">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan terlebih dahulu.</div>
+        </div>
+    </footer>
+
+    <!-- Interaksi navbar: menambahkan latar gelap ketika navbar berada di atas hero. -->
+    <script>
+        const navbar = document.querySelector(".navbar");
+        const hero = document.querySelector(".sg-hero");
+
+        function updateNavbarBackdrop() {
+            const heroBottom = hero.getBoundingClientRect().bottom;
+            navbar.classList.toggle("navbar-over-carousel", heroBottom > navbar.offsetHeight);
+        }
+
+        window.addEventListener("scroll", updateNavbarBackdrop, { passive: true });
+        window.addEventListener("resize", updateNavbarBackdrop);
+        updateNavbarBackdrop();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Temukan The all-new Hyundai SANTA FE, varian Prime dan Calligraphy, fitur, teknologi, serta spesifikasi lengkap.">
+    <title>The all-new SANTA FE | Hyundai Rancaekek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../home.css">
+    <style>
+        :root {
+            --sf-navy: #0a2542;
+            --sf-blue: #257ca3;
+            --sf-ink: #17191c;
+            --sf-muted: #69717a;
+            --sf-pale: #f3f5f7;
+        }
+        html { scroll-behavior: smooth; }
+        body { color: var(--sf-ink); background: #fff; }
+        .navbar.navbar-over-carousel { background: rgba(8,24,42,.82)!important; backdrop-filter: blur(12px); }
+        .sf-hero { position: relative; height: min(790px,92vh); min-height: 560px; overflow: hidden; color: #fff; }
+        .sf-hero .carousel-inner, .sf-hero .carousel-item { height: 100%; }
+        .sf-hero .carousel-item { position: relative; }
+        .sf-hero .carousel-item::after {
+            position: absolute; inset: 0; content: "";
+            background: linear-gradient(90deg,rgba(3,15,27,.82),rgba(3,15,27,.28) 68%,rgba(3,15,27,.08)),
+                        linear-gradient(0deg,rgba(3,15,27,.42),transparent 55%);
+        }
+        .sf-hero img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+        .hero-content { position:absolute; z-index:2; top:50%; left:50%; width:100%; transform:translate(-50%,-50%); padding:5rem 0; }
+        .hero-kicker, .section-kicker { color:#65bed7; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+        .hero-content h1 { max-width:760px; margin:.6rem 0 1rem; font-size:clamp(3.2rem,8vw,6.8rem); font-weight:800; letter-spacing:-.06em; line-height:.96; }
+        .hero-content p { max-width:650px; color:rgba(255,255,255,.84); font-size:clamp(1rem,2vw,1.25rem); line-height:1.7; }
+        .btn-sf { --bs-btn-color:#fff; --bs-btn-bg:var(--sf-blue); --bs-btn-border-color:var(--sf-blue); --bs-btn-hover-bg:#1b688a; --bs-btn-hover-border-color:#1b688a; --bs-btn-padding-x:1.25rem; --bs-btn-padding-y:.8rem; font-weight:700; }
+        .btn-sf-outline { color:#fff; border-color:rgba(255,255,255,.65); font-weight:700; }
+        .btn-sf-outline:hover { color:var(--sf-navy); background:#fff; border-color:#fff; }
+        .sf-section { padding:clamp(3.5rem,7vw,6rem) 0; scroll-margin-top:84px; }
+        .sf-section.bg-soft { background:var(--sf-pale); }
+        .section-heading { max-width:800px; margin:0 auto 2.7rem; text-align:center; }
+        .section-heading h2 { margin:.55rem 0 .8rem; font-size:clamp(2rem,4vw,3.4rem); font-weight:800; letter-spacing:-.045em; }
+        .section-heading p { margin:0; color:var(--sf-muted); font-size:1.05rem; line-height:1.75; }
+        .quick-specs { position:relative; z-index:2; margin-top:-44px; }
+        .quick-specs-inner { padding:1.5rem; border:1px solid rgba(9,36,66,.08); border-radius:1.25rem; background:#fff; box-shadow:0 18px 50px rgba(6,27,49,.12); }
+        .quick-spec { height:100%; padding:.5rem 1rem; border-right:1px solid #e8ebee; }
+        .quick-spec:last-child { border:0; }
+        .quick-spec i { color:var(--sf-blue); font-size:1.35rem; }
+        .quick-spec strong { display:block; margin-top:.55rem; font-size:1.05rem; }
+        .quick-spec span { color:var(--sf-muted); font-size:.85rem; }
+        .info-card, .trim-card, .benefit-card { height:100%; border:1px solid #e5e9ed; border-radius:1rem; background:#fff; }
+        .info-card { padding:1.6rem; }
+        .info-icon { display:grid; width:3rem; height:3rem; place-items:center; margin-bottom:1rem; border-radius:.9rem; color:var(--sf-navy); background:#e8f3f7; font-size:1.35rem; }
+        .info-card h3 { font-size:1.1rem; font-weight:800; }
+        .info-card p { margin:0; color:var(--sf-muted); line-height:1.65; }
+        .trim-card { overflow:hidden; transition:.2s ease; }
+        .trim-card:hover { transform:translateY(-4px); box-shadow:0 16px 35px rgba(13,35,57,.10); }
+        .trim-card-head { min-height:150px; padding:1.4rem; color:#fff; background:linear-gradient(135deg,#0b3158,#17649a); }
+        .trim-card-head.top { background:linear-gradient(135deg,#111820,#2f4a5c); }
+        .trim-card-head h3 { margin:.4rem 0 .2rem; font-size:1.55rem; font-weight:800; }
+        .trim-card-head p { margin:0; color:rgba(255,255,255,.8); }
+        .trim-card .card-body { padding:1.35rem; }
+        .trim-card .card-body p { min-height:5.2rem; color:var(--sf-muted); line-height:1.6; }
+        .trim-label { color:rgba(255,255,255,.72); font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+        .feature-image { width:100%; height:260px; object-fit:cover; border-radius:1rem; }
+        .table-shell { overflow:hidden; border:1px solid #e3e7eb; border-radius:1rem; background:#fff; box-shadow:0 8px 26px rgba(15,36,57,.04); }
+        .sf-table { min-width:980px; margin:0; }
+        .sf-table thead th { position:sticky; top:0; z-index:1; padding:.9rem .75rem; color:#fff; background:var(--sf-navy); font-size:.82rem; white-space:nowrap; }
+        .sf-table td,.sf-table th { padding:.72rem .75rem; vertical-align:middle; }
+        .sf-table tbody th { min-width:245px; font-weight:600; }
+        .sf-table td { min-width:110px; text-align:center; }
+        .sf-table .category-row th { color:var(--sf-navy); background:#eaf0f5; font-size:.8rem; letter-spacing:.04em; text-transform:uppercase; }
+        .yes { color:#087c61; font-weight:800; } .no { color:#aab1b8; } .value { color:#37424c; font-size:.82rem; line-height:1.45; }
+        .data-note { padding:1rem 1.2rem; border-left:4px solid var(--sf-blue); border-radius:.5rem; color:#47515a; background:#eef8fa; font-size:.9rem; }
+        .benefit-card { padding:1.75rem; color:#fff; background:linear-gradient(145deg,#092d54,#0b5782); }
+        .benefit-card i { color:#63d3e6; font-size:1.8rem; }
+        .benefit-card h3 { margin:1rem 0 .35rem; font-size:1.2rem; }
+        .benefit-card strong { display:block; font-size:1.6rem; }
+        .benefit-card p { margin:.5rem 0 0; color:rgba(255,255,255,.78); }
+        .sf-footer { padding:2.5rem 0; color:#d7e0e8; background:#101c28; }
+        @media(max-width:767.98px) {
+            .sf-hero { height:min(700px,88vh); min-height:580px; }
+            .hero-content { padding-right:2.75rem; padding-left:2.75rem; }
+            .hero-content h1 { font-size:clamp(2.5rem,10vw,3.8rem); }
+            .quick-spec { padding:.7rem; border:0; }
+        }
+        @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:.01ms!important; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navigasi utama">
+        <div class="container">
+            <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama"><span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sf btn-sm" href="../Contact.html">Minta Penawaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="carousel slide sf-hero" id="beranda" data-bs-ride="carousel" data-bs-interval="6000" aria-label="Galeri The all-new SANTA FE">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="0" class="active" aria-current="true" aria-label="SANTA FE tampak depan"></button>
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="1" aria-label="SANTA FE eksterior"></button>
+                <button type="button" data-bs-target="#beranda" data-bs-slide-to="2" aria-label="SANTA FE interior"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/page-01.jpg" alt="The all-new Hyundai SANTA FE">
+                    <div class="container hero-content"><span class="hero-kicker">Live Bigger</span><h1>SANTA FE</h1><p>Tampilan kokoh dan performa tinggi dengan kabin premium yang dirancang untuk petualangan keluarga.</p><div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-sf" href="#varian">Jelajahi Varian</a><a class="btn btn-sf-outline" href="../Contact.html">Hubungi Dealer</a></div></div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/page-03.jpg" alt="Eksterior The all-new SANTA FE" loading="lazy">
+                    <div class="container hero-content"><span class="hero-kicker">Bigger Drive</span><h1 style="font-size:clamp(2.8rem,7vw,5.8rem)">Lebih Kokoh</h1><p>H-lights memukau, quarter glass tersembunyi, dan LED Rear Combination Lamps untuk kesan gagah.</p><div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-sf" href="#desain">Lihat Desain</a><a class="btn btn-sf-outline" href="../Contact.html">Hubungi Dealer</a></div></div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/page-04.jpg" alt="Interior premium The all-new SANTA FE" loading="lazy">
+                    <div class="container hero-content"><span class="hero-kicker">Bigger Indulgence</span><h1 style="font-size:clamp(2.8rem,7vw,5.8rem)">Lebih Nyaman</h1><p>Kabin luas dan kursi kulit premium memastikan setiap perjalanan keluarga semakin istimewa.</p><div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-sf" href="#teknologi">Jelajahi Teknologi</a><a class="btn btn-sf-outline" href="../Contact.html">Hubungi Dealer</a></div></div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#beranda" data-bs-slide="prev" aria-label="Gambar sebelumnya"><span class="carousel-control-prev-icon"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#beranda" data-bs-slide="next" aria-label="Gambar berikutnya"><span class="carousel-control-next-icon"></span></button>
+        </section>
+
+        <div class="container quick-specs" aria-label="Ringkasan SANTA FE">
+            <div class="quick-specs-inner"><div class="row g-2">
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-speedometer2"></i><strong>194 PS</strong><span>Mesin 2.5 GDi</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-lightning-charge"></i><strong>235 PS</strong><span>Output sistem Hybrid</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-person-arms-up"></i><strong>6 / 7 kursi</strong><span>Konfigurasi kabin</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-shield-check"></i><strong>Hyundai SmartSense</strong><span>Bantuan berkendara</span></div></div>
+            </div></div>
+        </div>
+
+        <section class="sf-section" id="varian">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Pilihan varian</span><h2>Dua trim, empat pilihan mesin.</h2><p>SANTA FE tersedia dalam konfigurasi 7 penumpang untuk Prime dan 6 penumpang untuk Calligraphy, dengan pilihan mesin 2.5 GDi atau 1.6 T-GDi Hybrid.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">7 Passenger</span><h3>Prime</h3><p>2.5 GDi</p></div><div class="card-body"><p>Jok kulit, 20-inch alloy wheels, dual wireless charger, dan kabin terasa luas dengan konfigurasi 7 kursi.</p><a class="btn btn-outline-dark w-100" href="#spesifikasi">Lihat spesifikasi</a></div></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="card trim-card"><div class="trim-card-head"><span class="trim-label">7 Passenger Hybrid</span><h3>Prime Hybrid</h3><p>1.6 T-GDi Hybrid</p></div><div class="card-body"><p>Performa responsif, 20-inch alloy wheels, teknologi hybrid, dan tata kabin 7 kursi.</p><a class="btn btn-outline-dark w-100" href="#spesifikasi">Lihat spesifikasi</a></div></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="card trim-card"><div class="trim-card-head top"><span class="trim-label">6 Passenger</span><h3>Calligraphy</h3><p>2.5 GDi</p></div><div class="card-body"><p>Nappa leather, captain seat baris kedua, 21-inch alloy wheels, dan kelengkapan premium.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="card trim-card"><div class="trim-card-head top"><span class="trim-label">6 Passenger Hybrid</span><h3>Calligraphy Hybrid</h3><p>1.6 T-GDi Hybrid</p></div><div class="card-body"><p>Kabin 6 kursi, Nappa leather, teknologi hybrid, dan Hyundai SmartSense.</p><a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a></div></article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sf-section bg-soft" id="desain">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Desain &amp; kenyamanan</span><h2>Lebih besar di setiap sudut.</h2><p>Eksterior kokoh, kabin premium, dan ruang penyimpanan multifungsi mendukung perjalanan keluarga.</p></div>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-lightbulb"></i></div><h3>H-lights LED</h3><p>Desain headlamp LED dengan pencahayaan yang gagah dan mudah dikenali.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-circle"></i></div><h3>Roda 20 / 21 inci</h3><p>Prime menggunakan roda 20 inci, sedangkan Calligraphy menggunakan roda 21 inci.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-person-arms-up"></i></div><h3>Captain seat</h3><p>Calligraphy memiliki 2nd-row power reclining captain seat untuk konfigurasi 6 kursi.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-box-seam"></i></div><h3>Ruang multifungsi</h3><p>Bilateral multi-console, rear lower tray, UV-C sterilization tray, dan smart tailgate.</p></article></div>
+                </div>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6"><img class="feature-image" src="assets/page-04.jpg" alt="Interior SANTA FE" loading="lazy"></div>
+                    <div class="col-lg-6"><div class="p-4 p-lg-5 h-100 rounded-4 bg-white border"><span class="section-kicker">Pilihan warna interior</span><h3 class="h3 fw-bold mt-2">Black monotone leather / Nappa leather</h3><p class="text-secondary mb-3">Prime: Black monotone leather dengan charcoal black oak garnish. Calligraphy: Black monotone Nappa leather dengan black ink metal garnish.</p><span class="section-kicker">Warna eksterior</span><p class="text-secondary mb-0">Creamy White Pearl, Optic White Matte, Titan Gray Metallic, Midnight Black Pearl, dan Midnight Black Matte.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sf-section" id="teknologi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Teknologi &amp; performa</span><h2>Responsif, efisien, dan terhubung.</h2><p>Pilih mesin bensin 2.5 GDi atau teknologi 1.6 T-GDi Hybrid, dilengkapi fitur kendaraan cerdas.</p></div>
+                <div class="row g-4 mb-5">
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-fuel-pump"></i></div><h3>2.5 GDi</h3><p>194 PS pada 6.100 rpm dan 246 Nm pada 4.000 rpm.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-lightning-charge"></i></div><h3>1.6 T-GDi Hybrid</h3><p>Mesin 180 PS dan motor listrik 44,2 kW, dengan output gabungan hingga 235 PS.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-phone"></i></div><h3>Hyundai Bluelink</h3><p>Koneksi jarak jauh, bantuan darurat, pelacakan kendaraan, dan notifikasi keamanan.</p></article></div>
+                </div>
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5"><img class="feature-image" style="height:360px" src="assets/page-06.jpg" alt="Performa SANTA FE" loading="lazy"></div>
+                    <div class="col-lg-7">
+                        <h3 class="fw-bold">Hyundai SmartSense</h3>
+                        <p class="text-secondary">Fitur bantuan pengemudi tersedia pada Calligraphy sesuai ketentuan brosur. Fitur berfungsi sebagai sistem pendukung dan tidak menggantikan kewaspadaan pengemudi.</p>
+                        <div class="row g-3">
+                            <div class="col-sm-6"><div class="info-card"><h3>Lane &amp; cruise</h3><p>Lane Following Assist dan Smart Cruise Control with Stop &amp; Go.</p></div></div>
+                            <div class="col-sm-6"><div class="info-card"><h3>Collision avoidance</h3><p>Forward, blind-spot, rear cross-traffic, dan parking collision avoidance.</p></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sf-section bg-soft" id="bluelink">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai Bluelink</span><h2>Connect with your car.</h2><p>Layanan gratis selama 3 tahun pertama untuk membantu kendali penuh, keamanan, dan kenyamanan kendaraan.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-shield-check"></i></div><h3>Keamanan</h3><p>ACN, SOS, RSA, stolen vehicle tracking, serta immobilization dan notification.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-phone-vibrate"></i></div><h3>Kendali jarak jauh</h3><p>Remote engine, door lock, lamp, find my car, climate control, dan open/close window.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-geo-alt"></i></div><h3>Monitoring</h3><p>Geo-fence, speed notification, time-fence, valet mode, dan engine idle notification.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-clipboard2-pulse"></i></div><h3>Kondisi kendaraan</h3><p>Vehicle status, diagnostic report, health report, view around my vehicle, dan OTA updates.</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sf-section" id="equipment">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Equipment</span><h2>Bandingkan kelengkapan.</h2><p>Ringkasan perbedaan Prime dan Calligraphy berdasarkan brosur produk.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped sf-table">
+                        <thead><tr><th>Fitur</th><th>Prime</th><th>Calligraphy</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="3">Eksterior</th></tr>
+                            <tr><th>Headlamp</th><td class="value">LED MFR</td><td class="value">Dual projector lens</td></tr>
+                            <tr><th>Radiator grille</th><td class="value">Chrome</td><td class="value">Dark chrome</td></tr>
+                            <tr><th>Smart power tailgate</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Dual glass sunroofs</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>C-pillar assist handle</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>Bridge-type roof rail</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="3">Interior &amp; kenyamanan</th></tr>
+                            <tr><th>Material jok</th><td class="value">Leather</td><td class="value">Nappa leather</td></tr>
+                            <tr><th>Power 1st-row seats</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Relaxation mode</th><td class="no">—</td><td class="yes">● 1st row</td></tr>
+                            <tr><th>Dual wireless charger</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>Bilateral multi-console</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>UV-C sterilization tray</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>2nd-row captain seats</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>Instrument cluster</th><td class="value">12.3” TFT-LCD</td><td class="value">12.3” TFT-LCD</td></tr>
+                            <tr><th>Bose premium sound</th><td class="value">6 speakers</td><td class="value">12 speakers</td></tr>
+                            <tr><th>Remote start via smart key</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Integrated memory system</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="3">Keselamatan</th></tr>
+                            <tr><th>Hyundai SmartSense</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>Surround view monitor</th><td class="no">—</td><td class="yes">●</td></tr>
+                            <tr><th>Blind-spot view monitor</th><td class="no">—</td><td class="yes">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="data-note mt-3 mb-0">Sistem Hyundai SmartSense berfungsi sebagai pendukung. Pengemudi tetap bertanggung jawab mengendalikan kendaraan. Kelengkapan dapat berubah sesuai ketentuan Hyundai Motors Indonesia.</p>
+            </div>
+        </section>
+
+        <section class="sf-section bg-soft" id="spesifikasi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Spesifikasi teknis</span><h2>Performa dan dimensi.</h2><p>Data mesin, torsi, transmisi, suspensi, rem, dan roda dari brosur The all-new SANTA FE.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped sf-table">
+                        <thead><tr><th>Spesifikasi</th><th>Prime - 2.5 GDi</th><th>Prime Hybrid - 1.6 T-GDi</th><th>Calligraphy - 2.5 GDi</th><th>Calligraphy Hybrid - 1.6 T-GDi</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="5">Mesin</th></tr>
+                            <tr><th>Tipe</th><td>4 in-line</td><td>4 in-line</td><td>4 in-line</td><td>4 in-line</td></tr>
+                            <tr><th>Kapasitas silinder</th><td>2.497 cc</td><td>1.598 cc</td><td>2.497 cc</td><td>1.598 cc</td></tr>
+                            <tr><th>Sistem bahan bakar</th><td>Gasoline Direct Injection</td><td>Turbo Gasoline Direct Injection</td><td>Gasoline Direct Injection</td><td>Turbo Gasoline Direct Injection</td></tr>
+                            <tr><th>Tenaga maksimum</th><td>142,6 kW (194 PS) / 6.100 rpm</td><td>132,4 kW (180 PS) / 5.500 rpm</td><td>142,6 kW (194 PS) / 6.100 rpm</td><td>132,4 kW (180 PS) / 5.500 rpm</td></tr>
+                            <tr><th>Torsi maksimum</th><td>246 Nm / 4.000 rpm</td><td>265 Nm / 1.500–4.500 rpm</td><td>246 Nm / 4.000 rpm</td><td>265 Nm / 1.500–4.500 rpm</td></tr>
+                            <tr class="category-row"><th colspan="5">Motor hybrid &amp; baterai</th></tr>
+                            <tr><th>Motor listrik</th><td>—</td><td>PMSM, 44,2 kW</td><td>—</td><td>PMSM, 44,2 kW</td></tr>
+                            <tr><th>Torsi motor listrik</th><td>—</td><td>264 Nm / 1.700 rpm</td><td>—</td><td>264 Nm / 1.700 rpm</td></tr>
+                            <tr><th>Output gabungan</th><td>—</td><td>172 kW (235 PS), 367 Nm</td><td>—</td><td>172 kW (235 PS), 367 Nm</td></tr>
+                            <tr><th>Baterai HV</th><td>—</td><td>Lithium-ion, 1,49 kWh</td><td>—</td><td>Lithium-ion, 1,49 kWh</td></tr>
+                            <tr class="category-row"><th colspan="5">Transmisi &amp; sasis</th></tr>
+                            <tr><th>Transmisi</th><td>8-speed Automatic</td><td>6-speed Automatic</td><td>8-speed Automatic</td><td>6-speed Automatic</td></tr>
+                            <tr><th>Suspensi depan / belakang</th><td colspan="4">MacPherson Strut / Multi-Link</td></tr>
+                            <tr><th>Rem depan / belakang</th><td>Ventilated Disc / Solid Disc</td><td>Ventilated Disc / Ventilated Disc</td><td>Ventilated Disc / Solid Disc</td><td>Ventilated Disc / Ventilated Disc</td></tr>
+                            <tr><th>Dimensi roda</th><td>20 x 8,5J</td><td>20 x 8,5J</td><td>21 x 8,5J</td><td>21 x 8,5J</td></tr>
+                            <tr><th>Dimensi ban</th><td>255/45R20</td><td>255/45R20</td><td>245/45R21</td><td>245/45R21</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="row g-3 mt-4">
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Garansi kendaraan</span><h3 class="h4 fw-bold mt-2">4 tahun / 100.000 km</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Servis berkala</span><h3 class="h4 fw-bold mt-2">4 tahun / 60.000 km</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Baterai HV Hybrid</span><h3 class="h4 fw-bold mt-2">8 tahun / 160.000 km</h3></div></div>
+                    <div class="col-6 col-lg-3"><div class="info-card"><span class="section-kicker">Konfigurasi kursi</span><h3 class="h4 fw-bold mt-2">Prime 7 / Calligraphy 6</h3></div></div>
+                </div>
+                <p class="small text-secondary mt-3 mb-0">Garansi mana yang tercapai terlebih dahulu. PT Hyundai Motors Indonesia berhak mengubah spesifikasi dan kelengkapan tanpa pemberitahuan.</p>
+            </div>
+        </section>
+
+        <section class="sf-section" id="perlindungan">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai Hadir Untukmu</span><h2>Perlindungan purna jual.</h2><p>Program dukungan untuk pengalaman kepemilikan yang lebih tenang.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-clock"></i><h3>Call Center 24 jam</h3><strong>0 800 1 878 878</strong><p>Pusat informasi dan bantuan Hyundai 24 jam.</p></article></div>
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-tools"></i><h3>Genuine Parts</h3><strong>24 jam</strong><p>Ketersediaan suku cadang asli, atau gratis.</p></article></div>
+                    <div class="col-md-4"><article class="benefit-card"><i class="bi bi-house-heart"></i><h3>Roadside Assistance</h3><strong>24 jam</strong><p>Bantuan darurat dan layanan pendukung perjalanan.</p></article></div>
+                </div>
+                <div class="text-center mt-5"><h3 class="h4 fw-bold">Siap memilih The all-new SANTA FE?</h3><p class="text-secondary">Hubungi tim Hyundai Rancaekek untuk penawaran dan ketersediaan terbaru.</p><a class="btn btn-sf" href="../Contact.html">Hubungi kami <i class="bi bi-arrow-right ms-2"></i></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="sf-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div><strong>Hyundai Rancaekek</strong><div class="small">Informasi dirangkum dari brosur The all-new SANTA FE, Oktober 2024.</div></div>
+            <div class="small">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan.</div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.querySelector(".navbar");
+        const hero = document.querySelector(".sf-hero");
+        function updateNavbarBackdrop() {
+            const heroBottom = hero.getBoundingClientRect().bottom;
+            navbar.classList.toggle("navbar-over-carousel", heroBottom > navbar.offsetHeight);
+        }
+        window.addEventListener("scroll", updateNavbarBackdrop, { passive:true });
+        window.addEventListener("resize", updateNavbarBackdrop);
+        updateNavbarBackdrop();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

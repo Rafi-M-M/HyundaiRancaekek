@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Jelajahi Hyundai CRETA Active, Trend, Style, Prime, Alpha, N Line, dan N Line Turbo. Lihat fitur, eksterior, interior, serta spesifikasi lengkap.">
+    <title>Hyundai CRETA | Hyundai Rancaekek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../home.css">
+    <style>
+        :root {
+            --creta-navy: #062d59;
+            --creta-blue: #00a6c8;
+            --creta-ink: #17191c;
+            --creta-muted: #69717a;
+            --creta-pale: #f3f5f7;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--creta-ink);
+            background: #fff;
+        }
+
+        .navbar.navbar-over-carousel {
+            background: rgba(8, 24, 42, .76) !important;
+            backdrop-filter: blur(12px);
+        }
+
+        .navbar {
+            transition: background-color .25s ease, backdrop-filter .25s ease;
+        }
+
+        .creta-hero,
+        .creta-hero .carousel-inner,
+        .creta-hero .carousel-item {
+            height: min(790px, 92vh);
+            min-height: 520px;
+        }
+
+        .creta-hero {
+            padding: 0;
+        }
+
+        .creta-hero .carousel-item {
+            position: relative;
+        }
+
+        .creta-hero .carousel-item::after {
+            position: absolute;
+            inset: 0;
+            content: "";
+            background: linear-gradient(90deg, rgba(0, 0, 0, .66), rgba(0, 0, 0, .08) 80%),
+                linear-gradient(0deg, rgba(0, 0, 0, .38), transparent 55%);
+        }
+
+        .creta-hero .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .creta-hero .carousel-caption {
+            z-index: 1;
+            right: auto;
+            bottom: 13%;
+            left: max(8%, calc((100% - 1140px) / 2));
+            width: min(660px, 78%);
+            text-align: left;
+        }
+
+        .hero-eyebrow,
+        .section-eyebrow {
+            color: var(--creta-blue);
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+
+        .creta-hero h1 {
+            margin: .6rem 0 1rem;
+            font-size: clamp(3.2rem, 8vw, 6.8rem);
+            font-weight: 800;
+            letter-spacing: -.06em;
+            line-height: .96;
+        }
+
+        .creta-hero p {
+            max-width: 560px;
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            line-height: 1.65;
+        }
+
+        .btn-creta {
+            --bs-btn-color: #fff;
+            --bs-btn-bg: var(--creta-navy);
+            --bs-btn-border-color: var(--creta-navy);
+            --bs-btn-hover-color: #fff;
+            --bs-btn-hover-bg: #0a417b;
+            --bs-btn-hover-border-color: #0a417b;
+            --bs-btn-padding-x: 1.25rem;
+            --bs-btn-padding-y: .8rem;
+            font-weight: 700;
+        }
+
+        .btn-creta-light {
+            --bs-btn-color: var(--creta-ink);
+            --bs-btn-bg: #fff;
+            --bs-btn-border-color: #fff;
+            --bs-btn-hover-color: var(--creta-ink);
+            --bs-btn-hover-bg: #e8edf2;
+            --bs-btn-hover-border-color: #e8edf2;
+            font-weight: 700;
+        }
+
+        .creta-section {
+            padding: clamp(3.5rem, 7vw, 6rem) 0;
+            scroll-margin-top: 84px;
+        }
+
+        .creta-section.bg-creta-pale {
+            background: var(--creta-pale);
+        }
+
+        .section-heading {
+            max-width: 780px;
+            margin: 0 auto 2.7rem;
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            margin: .55rem 0 .8rem;
+            font-size: clamp(2rem, 4vw, 3.4rem);
+            font-weight: 800;
+            letter-spacing: -.045em;
+        }
+
+        .section-heading p {
+            margin: 0;
+            color: var(--creta-muted);
+            font-size: 1.05rem;
+            line-height: 1.75;
+        }
+
+        .quick-specs {
+            position: relative;
+            z-index: 2;
+            margin-top: -44px;
+        }
+
+        .quick-specs-inner {
+            padding: 1.5rem;
+            border: 1px solid rgba(9, 36, 66, .08);
+            border-radius: 1.25rem;
+            background: #fff;
+            box-shadow: 0 18px 50px rgba(6, 27, 49, .12);
+        }
+
+        .quick-spec {
+            height: 100%;
+            padding: .5rem 1rem;
+            border-right: 1px solid #e8ebee;
+        }
+
+        .quick-spec:last-child {
+            border: 0;
+        }
+
+        .quick-spec i {
+            color: var(--creta-blue);
+            font-size: 1.35rem;
+        }
+
+        .quick-spec strong {
+            display: block;
+            margin-top: .55rem;
+            font-size: 1.05rem;
+        }
+
+        .quick-spec span {
+            color: var(--creta-muted);
+            font-size: .85rem;
+        }
+
+        .variant-card {
+            height: 100%;
+            overflow: hidden;
+            border: 1px solid #e5e9ed;
+            border-radius: 1rem;
+            background: #fff;
+            transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+        }
+
+        .variant-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 166, 200, .55);
+            box-shadow: 0 16px 35px rgba(13, 35, 57, .1);
+        }
+
+        .variant-card-top {
+            min-height: 148px;
+            padding: 1.5rem;
+            color: #fff;
+            background: linear-gradient(135deg, #0b3158, #17649a);
+        }
+
+        .variant-card-top.alpha {
+            background: linear-gradient(135deg, #252b30, #5c6268);
+        }
+
+        .variant-card-top.nline {
+            background: linear-gradient(135deg, #171a20, #5a171d);
+        }
+
+        .variant-number {
+            color: rgba(255, 255, 255, .68);
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .variant-card h3 {
+            margin: .45rem 0 .25rem;
+            font-size: 1.65rem;
+            font-weight: 800;
+        }
+
+        .variant-card-top p {
+            margin: 0;
+            color: rgba(255, 255, 255, .8);
+            font-size: .9rem;
+        }
+
+        .variant-card .card-body {
+            padding: 1.4rem;
+        }
+
+        .variant-card .variant-highlight {
+            min-height: 3.3rem;
+            color: var(--creta-muted);
+            font-size: .92rem;
+            line-height: 1.6;
+        }
+
+        .variant-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .45rem;
+            margin: 1rem 0 1.25rem;
+        }
+
+        .variant-tag {
+            padding: .35rem .65rem;
+            border-radius: 2rem;
+            color: var(--creta-navy);
+            background: #edf4fa;
+            font-size: .75rem;
+            font-weight: 700;
+        }
+
+        .variant-card .btn {
+            font-size: .9rem;
+        }
+
+        .feature-card {
+            height: 100%;
+            padding: 1.6rem;
+            border: 1px solid #e5e9ed;
+            border-radius: 1rem;
+            background: #fff;
+        }
+
+        .feature-icon {
+            display: grid;
+            width: 3rem;
+            height: 3rem;
+            place-items: center;
+            margin-bottom: 1rem;
+            border-radius: .9rem;
+            color: var(--creta-navy);
+            background: #e8f5f8;
+            font-size: 1.35rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+        }
+
+        .feature-card p {
+            margin: 0;
+            color: var(--creta-muted);
+            line-height: 1.65;
+        }
+
+        .trim-detail {
+            height: 100%;
+            padding: 1.75rem;
+            border-radius: 1rem;
+            color: #fff;
+            background: var(--creta-navy);
+        }
+
+        .trim-detail h3 {
+            font-size: 1.45rem;
+            font-weight: 800;
+        }
+
+        .trim-detail p,
+        .trim-detail li {
+            color: rgba(255, 255, 255, .82);
+        }
+
+        .trim-detail ul {
+            margin: 0;
+            padding-left: 1.2rem;
+            line-height: 1.8;
+        }
+
+        .color-note {
+            color: var(--creta-muted);
+            font-size: .88rem;
+        }
+
+        .table-shell {
+            overflow: hidden;
+            border: 1px solid #e3e7eb;
+            border-radius: 1rem;
+            background: #fff;
+            box-shadow: 0 8px 26px rgba(15, 36, 57, .04);
+        }
+
+        .creta-table {
+            min-width: 930px;
+            margin: 0;
+        }
+
+        .creta-table thead th {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            padding: .95rem .8rem;
+            color: #fff;
+            background: var(--creta-navy);
+            font-size: .83rem;
+            white-space: nowrap;
+        }
+
+        .creta-table td,
+        .creta-table th {
+            padding: .75rem .8rem;
+            vertical-align: middle;
+        }
+
+        .creta-table tbody th {
+            min-width: 245px;
+            font-weight: 600;
+        }
+
+        .creta-table .category-row th {
+            padding: .7rem .8rem;
+            color: var(--creta-navy);
+            background: #eaf0f5;
+            font-size: .83rem;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .creta-table td {
+            min-width: 112px;
+            text-align: center;
+        }
+
+        .feature-yes {
+            color: #087c61;
+            font-size: 1.15rem;
+            font-weight: 800;
+        }
+
+        .feature-no {
+            color: #aab1b8;
+        }
+
+        .feature-value {
+            color: #37424c;
+            font-size: .82rem;
+            line-height: 1.45;
+        }
+
+        .spec-table {
+            min-width: 700px;
+        }
+
+        .spec-table thead th {
+            position: static;
+        }
+
+        .spec-table tbody th {
+            min-width: 230px;
+        }
+
+        .dimension-card {
+            height: 100%;
+            padding: 1.5rem;
+            border: 1px solid #e3e7eb;
+            border-radius: 1rem;
+            background: #fff;
+        }
+
+        .dimension-card strong {
+            display: block;
+            color: var(--creta-navy);
+            font-size: 1.7rem;
+        }
+
+        .dimension-card span {
+            color: var(--creta-muted);
+            font-size: .9rem;
+        }
+
+        .safety-note {
+            padding: 1rem 1.2rem;
+            border-left: 4px solid var(--creta-blue);
+            border-radius: .5rem;
+            color: #47515a;
+            background: #eef8fa;
+            font-size: .9rem;
+            line-height: 1.6;
+        }
+
+        .warranty-card {
+            height: 100%;
+            padding: 1.75rem;
+            border-radius: 1rem;
+            color: #fff;
+            background: linear-gradient(145deg, #092d54, #0b5782);
+        }
+
+        .warranty-card i {
+            color: #63d3e6;
+            font-size: 1.8rem;
+        }
+
+        .warranty-card h3 {
+            margin: 1rem 0 .35rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .warranty-card strong {
+            display: block;
+            font-size: 1.8rem;
+        }
+
+        .warranty-card p {
+            margin: .5rem 0 0;
+            color: rgba(255, 255, 255, .78);
+            font-size: .9rem;
+        }
+
+        .creta-footer {
+            padding: 2.5rem 0;
+            color: #d7e0e8;
+            background: #101c28;
+        }
+
+        .creta-footer a {
+            color: #fff;
+        }
+
+        @media (max-width: 767.98px) {
+            .creta-hero,
+            .creta-hero .carousel-inner,
+            .creta-hero .carousel-item {
+                height: 78vh;
+                min-height: 500px;
+            }
+
+            .creta-hero .carousel-caption {
+                bottom: 12%;
+                left: 8%;
+                width: 84%;
+            }
+
+            .quick-spec {
+                padding: .7rem;
+                border: 0;
+            }
+
+            .creta-table thead th {
+                position: static;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navigasi utama">
+        <div class="container">
+            <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama">
+                <span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-creta btn-sm" href="../Contact.html">Minta
+                            Penawaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="cretaHero" class="carousel slide creta-hero" data-bs-ride="carousel" data-bs-interval="6000"
+            aria-label="Hyundai CRETA">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#cretaHero" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Tampilan Hyundai CRETA"></button>
+                <button type="button" data-bs-target="#cretaHero" data-bs-slide-to="1"
+                    aria-label="Detail Hyundai CRETA N Line"></button>
+                <button type="button" data-bs-target="#cretaHero" data-bs-slide-to="2"
+                    aria-label="Detail lampu Hyundai CRETA"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/new-creta/banner/1366x768%20Banner%20KV%20Creta.jpg"
+                        alt="Hyundai CRETA terbaru dengan desain SUV modern">
+                    <div class="carousel-caption">
+                        <span class="hero-eyebrow">One smart SUV, three ways to lead</span>
+                        <h1>New CRETA</h1>
+                        <p>Temukan karakter yang paling sesuai dengan perjalananmu: praktis, premium, atau sporty.</p>
+                        <a class="btn btn-creta-light" href="#varian">Jelajahi Varian <i
+                                class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/new-creta/exterior/Front-Radiator-Grille-with-N-Line-Emblem-1620x911.png"
+                        alt="Detail grille eksklusif Hyundai CRETA N Line" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="hero-eyebrow">Tampil berani</span>
+                        <h2>N Line</h2>
+                        <p>Sentuhan sporty khas N Line, tersedia dengan pilihan mesin MPI dan Turbo GDi.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/new-creta/exterior/Connecting-LED-Lamps-1620x911.png"
+                        alt="Detail pencahayaan Hyundai CRETA" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="hero-eyebrow">Smart technology inside</span>
+                        <h2>Nyaman di setiap perjalanan</h2>
+                        <p>Hyundai Bluelink, ventilated seats, dan teknologi bantuan pengemudi pada varian terpilih.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#cretaHero" data-bs-slide="prev"
+                aria-label="Slide sebelumnya">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#cretaHero" data-bs-slide="next"
+                aria-label="Slide berikutnya">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </section>
+
+        <div class="container quick-specs" aria-label="Ringkasan spesifikasi Hyundai CRETA">
+            <div class="quick-specs-inner">
+                <div class="row g-2">
+                    <div class="col-6 col-lg-3">
+                        <div class="quick-spec">
+                            <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                            <strong>115–160 PS</strong>
+                            <span>Tenaga maksimum</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="quick-spec">
+                            <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
+                            <strong>MT · iVT · DCT</strong>
+                            <span>Pilihan transmisi</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="quick-spec">
+                            <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>
+                            <strong>Ground clearance 190 mm*</strong>
+                            <span>Dimensi siap untuk beragam jalan</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="quick-spec">
+                            <i class="bi bi-shield-check" aria-hidden="true"></i>
+                            <strong>Hyundai SmartSense</strong>
+                            <span>ADAS tersedia pada varian terpilih</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="creta-section" id="varian">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Pilihan CRETA</span>
+                    <h2>Satu SUV. Karakter yang berbeda.</h2>
+                    <p>Dari Active yang fungsional hingga N Line Turbo yang bertenaga, bandingkan sorotan setiap varian
+                        berdasarkan brosur New CRETA.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-xl-4">
+                        <article class="card variant-card">
+                            <div class="variant-card-top">
+                                <span class="variant-number">01 · Essential</span>
+                                <h3>Active</h3>
+                                <p>Praktis untuk perjalanan harian</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Fitur inti CRETA, transmisi manual 6-percepatan, dan roda
+                                    alloy 17 inci.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">6MT</span><span class="variant-tag">2 airbags</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-4">
+                        <article class="card variant-card">
+                            <div class="variant-card-top">
+                                <span class="variant-number">02 · Connected</span>
+                                <h3>Trend</h3>
+                                <p>Teknologi terkoneksi dan praktis</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Menambahkan Bluelink, layar sentuh 8 inci, kamera belakang,
+                                    wireless charger, serta pilihan transmisi MT atau iVT.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">MT / iVT</span><span class="variant-tag">Bluelink</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-4">
+                        <article class="card variant-card">
+                            <div class="variant-card-top">
+                                <span class="variant-number">03 · Comfort</span>
+                                <h3>Style</h3>
+                                <p>Kenyamanan untuk setiap perjalanan</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Ventilated seats, drive &amp; traction mode, jok artificial
+                                    leather, dan navigasi built-in.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">Ventilated seats</span><span
+                                        class="variant-tag">Drive mode</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <article class="card variant-card">
+                            <div class="variant-card-top">
+                                <span class="variant-number">04 · Premium</span>
+                                <h3>Prime</h3>
+                                <p>Teknologi dan kenyamanan premium</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Panoramic sunroof, panoramic integrated display, audio
+                                    BOSE, dan Hyundai SmartSense.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">BOSE</span><span class="variant-tag">ADAS</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <article class="card variant-card">
+                            <div class="variant-card-top alpha">
+                                <span class="variant-number">05 · Bold</span>
+                                <h3>Alpha</h3>
+                                <p>Aksen gelap yang berkarakter</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Paket eksterior dan interior Alpha eksklusif, velg hitam,
+                                    serta electric power tailgate.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">Black styling</span><span
+                                        class="variant-tag">Power tailgate</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <article class="card variant-card">
+                            <div class="variant-card-top nline">
+                                <span class="variant-number">06 · Sport</span>
+                                <h3>N Line</h3>
+                                <p>Gaya sporty, mesin 1.5 MPI</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Bumper N Line, dual tip muffler, velg eksklusif 18 inci,
+                                    dan Surround View Monitor.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 MPI</span><span
+                                        class="variant-tag">iVT</span><span class="variant-tag">SVM</span></div>
+                                <a class="btn btn-outline-dark w-100" href="#equipment">Lihat kelengkapan</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <article class="card variant-card">
+                            <div class="variant-card-top nline">
+                                <span class="variant-number">07 · Sport Turbo</span>
+                                <h3>N Line Turbo</h3>
+                                <p>Performa turbo yang lebih bertenaga</p>
+                            </div>
+                            <div class="card-body">
+                                <p class="variant-highlight">Mesin 1.5 Turbo GDi, tenaga 160 PS, torsi 253 Nm, dan
+                                    transmisi 7-speed DCT.</p>
+                                <div class="variant-tags"><span class="variant-tag">1.5 Turbo GDi</span><span
+                                        class="variant-tag">7-speed DCT</span><span class="variant-tag">160 PS</span>
+                                </div>
+                                <a class="btn btn-outline-dark w-100" href="#spesifikasi">Lihat spesifikasi</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <p class="color-note mt-4 mb-0">N Line tersedia dengan mesin 1.5 MPI maupun 1.5 Turbo GDi. Ketersediaan
+                    warna, varian, dan kelengkapan dapat berubah; konfirmasi kepada dealer Hyundai.</p>
+            </div>
+        </section>
+
+        <section class="creta-section bg-creta-pale" id="desain">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Desain &amp; kenyamanan</span>
+                    <h2>Detail yang membuatnya CRETA.</h2>
+                    <p>Eksterior tegas dan kabin lapang dengan kombinasi fitur yang berbeda di setiap trim.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-brightness-high" aria-hidden="true"></i></div>
+                            <h3>Pencahayaan modern</h3>
+                            <p>LED front center position lamp dan DRL tersedia mulai Trend; lampu depan LED MFR
+                                Low/High pada Style hingga N Line.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-circle" aria-hidden="true"></i></div>
+                            <h3>Roda sesuai karakter</h3>
+                            <p>Velg 17 inci dengan desain sesuai trim, velg hitam khas Alpha, dan velg eksklusif N Line
+                                berukuran 18 inci.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-sun" aria-hidden="true"></i></div>
+                            <h3>Panoramic sunroof</h3>
+                            <p>Menambah kesan lapang di kabin, tersedia pada Prime, Alpha, serta N Line.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-snow" aria-hidden="true"></i></div>
+                            <h3>Ventilated seats</h3>
+                            <p>Ventilasi kursi baris depan tersedia mulai Style untuk kenyamanan saat berkendara.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-4">
+                        <div class="trim-detail">
+                            <span class="section-eyebrow">Prime</span>
+                            <h3 class="mt-2">Make it sharp, play it smart.</h3>
+                            <p>Sentuhan premium untuk tampilan dan kenyamanan sehari-hari.</p>
+                            <ul>
+                                <li>Velg 17 inci diamond cut</li>
+                                <li>Panoramic sunroof dan atap two-tone (opsional)</li>
+                                <li>BOSE Premium Sound System 8-speaker</li>
+                                <li>Air purifier, ambient lighting, dan paddle shifter</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="trim-detail">
+                            <span class="section-eyebrow">Alpha</span>
+                            <h3 class="mt-2">Made to be bold.</h3>
+                            <p>Nuansa hitam eksklusif dipadukan fitur kenyamanan kelas atas.</p>
+                            <ul>
+                                <li>Black glossy 17 inci alloy wheel</li>
+                                <li>Black skid plate, C-pillar, roof rack, dan spion</li>
+                                <li>Electric Power Tailgate</li>
+                                <li>Interior gelap dengan panoramic integrated display</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="trim-detail">
+                            <span class="section-eyebrow">N Line</span>
+                            <h3 class="mt-2">True performance.</h3>
+                            <p>Desain sporty dengan detail eksklusif di luar dan di dalam kabin.</p>
+                            <ul>
+                                <li>Velg N Line 18 inci dan red brake calipers</li>
+                                <li>Bumper, grille, emblem, dan dual tip muffler khas N Line</li>
+                                <li>Jok red-stitch leather dan red ambient lighting</li>
+                                <li>Power-adjustable driver seat dan Surround View Monitor</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <p class="color-note mt-4 mb-0"><strong>Pilihan warna:</strong> Prime menawarkan pilihan warna
+                    single-tone dan two-tone; Alpha dan N Line memiliki pilihan warna matte/metallic dengan atap hitam.
+                    Pilihan warna aktual dapat berbeda antarvarian dan ketersediaan.</p>
+            </div>
+        </section>
+
+        <section class="creta-section" id="teknologi">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Teknologi pintar</span>
+                    <h2>Lebih terhubung. Lebih percaya diri.</h2>
+                    <p>Teknologi kenyamanan, konektivitas, dan Hyundai SmartSense mendukung pengalaman berkendara
+                        pengemudi dan penumpang.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-phone" aria-hidden="true"></i></div>
+                            <h3>Hyundai Bluelink</h3>
+                            <p>Layanan connected car untuk kendali jarak jauh, notifikasi keamanan, status kendaraan,
+                                dan bantuan darurat. Tersedia mulai Trend.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-display" aria-hidden="true"></i></div>
+                            <h3>Integrated display</h3>
+                            <p>Sistem infotainment layar sentuh 8 inci pada Active/Trend dan 10,25 inci pada
+                                Style–N Line, dengan navigasi built-in mulai Style.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-soundwave" aria-hidden="true"></i></div>
+                            <h3>Audio premium</h3>
+                            <p>Sound system 4-speaker pada Active, 6-speaker pada Trend, serta BOSE Premium 8-speaker
+                                pada Prime, Alpha, dan N Line.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="feature-card">
+                            <div class="feature-icon"><i class="bi bi-camera" aria-hidden="true"></i></div>
+                            <h3>Monitor sekeliling</h3>
+                            <p>Surround View Monitor, Blind-spot View Monitor, dan kamera 360° tersedia khusus N Line
+                                sesuai kelengkapan brosur.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="mt-5">
+                    <h3 class="h4 fw-bold mb-3">Hyundai SmartSense</h3>
+                    <div class="table-responsive table-shell">
+                        <table class="table table-striped align-middle creta-table mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Fitur keselamatan aktif</th>
+                                    <th scope="col">Active</th>
+                                    <th scope="col">Trend</th>
+                                    <th scope="col">Style</th>
+                                    <th scope="col">Prime</th>
+                                    <th scope="col">Alpha</th>
+                                    <th scope="col">N Line</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Blind-Spot Collision-Avoidance Assist (BCA)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Blind-Spot View Monitor (BVM)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Driver Attention Warning (DAW) + Leading Vehicle Departure Alert</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Driver Rear View Monitor (DRVM)</th>
+                                    <td class="feature-no">—</td><td class="feature-value">Tanpa switch</td><td class="feature-no">—</td>
+                                    <td class="feature-value">Dengan switch</td><td class="feature-value">Dengan switch</td><td class="feature-value">Dengan switch</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Forward Collision-Avoidance Assist (FCA)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Lane Following Assist (LFA) &amp; Lane Keeping Assist (LKA)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Rear Cross-Traffic Collision-Avoidance Assist (RCCA)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Smart Cruise Control (SCC) with Stop &amp; Go</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Surround View Monitor (SVM)</th>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                    <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="safety-note mt-3 mb-0">Fitur bantuan pengemudi merupakan sistem pendukung. Pengemudi
+                        harus tetap fokus dan berhati-hati selama berkendara. Ketersediaan fitur mengacu pada tabel
+                        Equipment brosur New CRETA; N Line Turbo menggunakan kelengkapan N Line.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="creta-section bg-creta-pale" id="equipment">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Equipment</span>
+                    <h2>Bandingkan kelengkapan</h2>
+                    <p>Ringkasan fitur utama berdasarkan matriks Equipment pada brosur New CRETA. Geser tabel ke
+                        samping pada layar kecil.</p>
+                </div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped creta-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Fitur</th>
+                                <th scope="col">Active</th>
+                                <th scope="col">Trend</th>
+                                <th scope="col">Style</th>
+                                <th scope="col">Prime</th>
+                                <th scope="col">Alpha</th>
+                                <th scope="col">N Line</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Power &amp; handling</th></tr>
+                            <tr>
+                                <th scope="row">Paddle shifter</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cruise control</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Drive mode (Eco / Normal / Sport / Smart)</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Traction mode (Snow / Mud / Sand)</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Electronic Parking Brake (EPB) with Auto Hold</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Eksterior</th></tr>
+                            <tr>
+                                <th scope="row">Grille radiator</th>
+                                <td class="feature-value">Dark metal mesh</td><td class="feature-value">Dark metal mesh</td>
+                                <td class="feature-value">Liquid dark metal mesh</td><td class="feature-value">Liquid dark metal mesh</td>
+                                <td class="feature-value">Liquid dark metal mesh</td><td class="feature-value">Satin black paint</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Headlamp</th>
+                                <td class="feature-value">Halogen projection</td><td class="feature-value">LED MFR Low/Hi</td>
+                                <td class="feature-value">LED MFR Low/Hi</td><td class="feature-value">LED MFR Low/Hi</td>
+                                <td class="feature-value">LED MFR Low/Hi</td><td class="feature-value">LED MFR Low/Hi</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">LED front center position lamp &amp; DRL</th>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Spion elektrik + auto fold/unfold welcome function</th>
+                                <td class="feature-value">Elektrik</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Electric tailgate release</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Electric Power Tailgate</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-no">—</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sequential turn signal</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Door handles body color</th>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Roof rack</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-value">Matt black</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Panoramic sunroof &amp; dual-tone roof (opsional)</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rear combination lamps</th>
+                                <td class="feature-value">Bulb</td><td class="feature-value">Bulb</td><td class="feature-value">Bulb</td>
+                                <td class="feature-value">LED</td><td class="feature-value">LED</td><td class="feature-value">LED</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Velg alloy</th>
+                                <td class="feature-value">17” silver</td><td class="feature-value">17” diamond cut</td>
+                                <td class="feature-value">17” diamond cut</td><td class="feature-value">17” diamond cut</td>
+                                <td class="feature-value">17” black</td><td class="feature-value">18” N Line</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Paket aksesori khusus</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-no">—</td><td class="feature-value">Alpha kit</td><td class="feature-value">N Line kit</td>
+                            </tr>
+
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Interior &amp; kenyamanan</th></tr>
+                            <tr>
+                                <th scope="row">LCD cluster</th>
+                                <td class="feature-value">4,2” supervision</td><td class="feature-value">4,2” supervision</td>
+                                <td class="feature-value">4,2” supervision</td><td class="feature-value">10,25” integrated</td>
+                                <td class="feature-value">10,25” integrated</td><td class="feature-value">10,25” integrated</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Jok</th>
+                                <td class="feature-value">Full cloth</td><td class="feature-value">Full cloth</td>
+                                <td class="feature-value">Artificial leather</td><td class="feature-value">Artificial leather</td>
+                                <td class="feature-value">Artificial leather</td><td class="feature-value">Artificial leather</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Ambient mood lighting</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-value">Oranye</td>
+                                <td class="feature-value">Oranye</td><td class="feature-value">Oranye</td><td class="feature-value">Merah</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Front-row ventilated seats</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Power-adjustable driver seat 8-way</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Steering wheel adjustment</th>
+                                <td class="feature-value">Tilt</td><td class="feature-value">Tilt</td>
+                                <td class="feature-value">Tilt &amp; telescopic</td><td class="feature-value">Tilt &amp; telescopic</td>
+                                <td class="feature-value">Tilt &amp; telescopic</td><td class="feature-value">Tilt &amp; telescopic</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Air purifier &amp; wireless charger</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rear A/C vents &amp; rear center armrest</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Power windows front &amp; rear</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-value">Auto up/down driver</td><td class="feature-value">Auto up/down driver</td>
+                                <td class="feature-value">Auto up/down driver</td><td class="feature-value">Auto up/down driver</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Push start button &amp; auto light control</th>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">12V console power outlet</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">12V luggage power outlet</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">FATC dengan auto ventilation</th>
+                                <td class="feature-value">Manual A/C</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Infotainment &amp; konektivitas</th></tr>
+                            <tr>
+                                <th scope="row">Infotainment touchscreen</th>
+                                <td class="feature-value">8 inci</td><td class="feature-value">8 inci</td>
+                                <td class="feature-value">10,25 inci</td><td class="feature-value">10,25 inci</td>
+                                <td class="feature-value">10,25 inci</td><td class="feature-value">10,25 inci</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Hyundai Bluelink</th>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Navigasi built-in</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">USB-C charging port depan &amp; belakang</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Steering wheel audio &amp; Bluetooth remote</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">BOSE Premium Sound System</th>
+                                <td class="feature-no">—</td><td class="feature-no">—</td><td class="feature-no">—</td>
+                                <td class="feature-value">8 speaker</td><td class="feature-value">8 speaker</td><td class="feature-value">8 speaker</td>
+                            </tr>
+
+                            <tr class="category-row"><th colspan="7" scope="colgroup">Keselamatan standar</th></tr>
+                            <tr>
+                                <th scope="row">ABS, BAS, ESC, ESS, HAC &amp; VSM</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Airbags</th>
+                                <td class="feature-value">2</td><td class="feature-value">2</td><td class="feature-value">6</td>
+                                <td class="feature-value">6</td><td class="feature-value">6</td><td class="feature-value">6</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Parking Distance Warning (PDW) belakang</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rear view camera dengan adaptive guides</th>
+                                <td class="feature-no">—</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">TPMS, speed-sensing lock &amp; impact-sensing unlock</th>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                                <td class="feature-yes">●</td><td class="feature-yes">●</td><td class="feature-yes">●</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="color-note mt-3 mb-0">Tabel di atas merangkum kelengkapan utama brosur. Paket aksesori Alpha dan N
+                    Line mencakup detail trim khusus; N Line Turbo berbagi perlengkapan N Line dengan perbedaan utama
+                    pada mesin dan transmisi.</p>
+            </div>
+        </section>
+
+        <section class="creta-section" id="spesifikasi">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Spesifikasi teknis</span>
+                    <h2>Performa sesuai pilihanmu.</h2>
+                    <p>Mesin 1.5 MPI untuk Active hingga N Line, serta 1.5 Turbo GDi khusus N Line Turbo. Data teknis
+                        dirangkum dari brosur New CRETA.</p>
+                </div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped align-middle creta-table spec-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Spesifikasi</th>
+                                <th scope="col">Active</th>
+                                <th scope="col">Trend</th>
+                                <th scope="col">Style</th>
+                                <th scope="col">Prime</th>
+                                <th scope="col">Alpha</th>
+                                <th scope="col">N Line</th>
+                                <th scope="col">N Line Turbo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Kapasitas mesin</th><td>1.497 cc</td><td>1.497 cc</td><td>1.497 cc</td><td>1.497 cc</td><td>1.497 cc</td><td>1.497 cc</td><td>1.482 cc</td></tr>
+                            <tr><th scope="row">Konfigurasi silinder</th><td colspan="7" class="text-center">In-line 4</td></tr>
+                            <tr><th scope="row">Sistem intake</th><td colspan="6" class="text-center">Variable Intake System (VIS)</td><td>Turbocharger</td></tr>
+                            <tr><th scope="row">Tenaga maksimum</th><td colspan="6" class="text-center">115 PS / 6.300 rpm (84,4 kW / 6.300 rpm)</td><td>160 PS / 5.500 rpm (117,5 kW / 5.500 rpm)</td></tr>
+                            <tr><th scope="row">Torsi maksimum</th><td colspan="6" class="text-center">143,8 Nm / 4.500 rpm (14,7 kgm / 4.500 rpm)</td><td>253 Nm / 1.500–3.500 rpm (25,8 kgm / 1.500–3.500 rpm)</td></tr>
+                            <tr><th scope="row">Sistem bahan bakar</th><td colspan="6" class="text-center">MPI (Multi Point Injection)</td><td>GDi (Gasoline Direct Injection)</td></tr>
+                            <tr><th scope="row">Transmisi</th><td>6-speed manual</td><td>6-speed manual / iVT</td><td>iVT</td><td>iVT</td><td>iVT</td><td>iVT</td><td>7-speed DCT</td></tr>
+                            <tr><th scope="row">Kemudi</th><td colspan="7" class="text-center">Column - Motor Driven Power Steering (C-MDPS)</td></tr>
+                            <tr><th scope="row">Radius putar minimum</th><td colspan="7" class="text-center">5,4 m</td></tr>
+                            <tr><th scope="row">Suspensi depan</th><td colspan="7" class="text-center">MacPherson Strut</td></tr>
+                            <tr><th scope="row">Rem depan</th><td colspan="6" class="text-center">15 inci ventilated disc, floating-caliper</td><td>16 inci ventilated disc, floating-caliper</td></tr>
+                            <tr><th scope="row">Rem belakang</th><td colspan="7" class="text-center">14 inci solid disc</td></tr>
+                            <tr><th scope="row">Rem parkir</th><td colspan="7" class="text-center">Electronic Parking Brake (EPB) dengan Auto Hold</td></tr>
+                            <tr><th scope="row">Ukuran roda</th><td colspan="5" class="text-center">6,5J x 17 inci alloy wheel</td><td>6,5J x 18 inci alloy wheel</td><td>6,5J x 18 inci alloy wheel</td></tr>
+                            <tr><th scope="row">Ukuran ban</th><td colspan="5" class="text-center">215/60R17 96H</td><td>215/55R18 95H</td><td>215/55R18 95H</td></tr>
+                            <tr><th scope="row">Kapasitas bagasi (VDA)</th><td colspan="7" class="text-center">433 L / 1.401 L (minimum / maksimum)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="row g-3 mt-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="dimension-card"><strong>4.330 mm</strong><span>Panjang keseluruhan</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="dimension-card"><strong>1.790 mm</strong><span>Lebar keseluruhan</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="dimension-card"><strong>1.635 mm</strong><span>Tinggi keseluruhan</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="dimension-card"><strong>2.610 mm</strong><span>Wheelbase</span></div>
+                    </div>
+                </div>
+                <h3 class="h4 fw-bold mt-5 mb-3">Rasio transmisi</h3>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped align-middle creta-table spec-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Rasio (:1)</th>
+                                <th scope="col">6-speed manual<br><span class="fw-normal">Active / Trend MT</span></th>
+                                <th scope="col">iVT<br><span class="fw-normal">Trend iVT–N Line</span></th>
+                                <th scope="col">7-speed DCT<br><span class="fw-normal">N Line Turbo</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">1st</th><td>3.833</td><td>—</td><td>3.929</td></tr>
+                            <tr><th scope="row">2nd</th><td>2.143</td><td>—</td><td>2.318</td></tr>
+                            <tr><th scope="row">3rd</th><td>1.370</td><td>—</td><td>1.957</td></tr>
+                            <tr><th scope="row">4th</th><td>1.036</td><td>—</td><td>1.023</td></tr>
+                            <tr><th scope="row">5th</th><td>0.839</td><td>—</td><td>0.778</td></tr>
+                            <tr><th scope="row">6th</th><td>0.727</td><td>—</td><td>0.837</td></tr>
+                            <tr><th scope="row">7th</th><td>—</td><td>—</td><td>0.681</td></tr>
+                            <tr><th scope="row">Rentang rasio iVT</th><td>—</td><td>2.680–0.385</td><td>—</td></tr>
+                            <tr><th scope="row">Reverse</th><td>3.700</td><td>2.822–1.822</td><td>5.304</td></tr>
+                            <tr><th scope="row">Final</th><td>4.563</td><td>6.483</td><td>4.786 / 3.526</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="safety-note mt-3">Ground clearance pada brosur Mei 2026 tercantum 190 mm; halaman
+                    spesifikasi Hyundai saat ini mencantumkan 200 mm. Sistem pengereman menggunakan konfigurasi
+                    dual-diagonal, split-circuit, power-assisted dengan ABS dan ESC. PT Hyundai Motors Indonesia dapat
+                    mengubah spesifikasi dan kelengkapan tanpa pemberitahuan; konfirmasi spesifikasi unit kepada dealer.
+                </div>
+            </div>
+        </section>
+
+        <section class="creta-section bg-creta-pale" id="perlindungan">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">myHyundaiCare</span>
+                    <h2>Perlindungan untuk perjalanan panjang.</h2>
+                    <p>Komitmen layanan dan perlindungan Hyundai sebagaimana tercantum pada brosur New CRETA. Syarat
+                        dan ketentuan berlaku.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="warranty-card">
+                            <i class="bi bi-shield-check" aria-hidden="true"></i>
+                            <h3>Garansi kendaraan</h3>
+                            <strong>4 tahun / 100.000 km</strong>
+                            <p>Mana yang tercapai terlebih dahulu.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="warranty-card">
+                            <i class="bi bi-tools" aria-hidden="true"></i>
+                            <h3>Gratis servis berkala</h3>
+                            <strong>4 tahun / 60.000 km</strong>
+                            <p>Gratis jasa dan suku cadang servis berkala sesuai ketentuan.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="warranty-card">
+                            <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+                            <h3>Resale Value Guarantee</h3>
+                            <strong>70%</strong>
+                            <p>Program nilai jual kembali dan trade-in benefit mengikuti syarat yang berlaku.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <h3 class="h4 fw-bold">Siap menemukan CRETA yang cocok?</h3>
+                    <p class="text-secondary">Hubungi tim Hyundai Rancaekek untuk harga dan ketersediaan terbaru.</p>
+                    <a class="btn btn-creta" href="../Contact.html">Hubungi kami <i class="bi bi-arrow-right ms-2"
+                            aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="creta-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div>
+                <strong>Hyundai Rancaekek</strong>
+                <div class="small">Informasi New CRETA mengacu brosur Hyundai Motors Indonesia, Mei 2026, dan
+                    <a href="https://www.hyundai.com/id/id/find-a-car/new-creta/specification">halaman spesifikasi resmi</a>.
+                </div>
+            </div>
+            <div class="small">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan terlebih dahulu.</div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.querySelector(".navbar");
+        const cretaHero = document.querySelector(".creta-hero");
+
+        function updateNavbarBackdrop() {
+            const heroBottom = cretaHero.getBoundingClientRect().bottom;
+            navbar.classList.toggle("navbar-over-carousel", heroBottom > navbar.offsetHeight);
+        }
+
+        window.addEventListener("scroll", updateNavbarBackdrop, { passive: true });
+        window.addEventListener("resize", updateNavbarBackdrop);
+        updateNavbarBackdrop();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

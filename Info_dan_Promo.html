@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Informasi program penjualan dan promo akhir tahun Hyundai Rancaekek. Hubungi dealer untuk penawaran yang sedang berlaku.">
+  <title>Info &amp; Promo Akhir Tahun | Hyundai Rancaekek</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="home.css">
+  <style>
+    .promo-hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(3rem, 8vw, 6.5rem) 0;
+      color: #fff;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(255, 193, 7, .2), transparent 22rem),
+        linear-gradient(125deg, #101a2b, #123f69 72%, #087b9a);
+    }
+
+    .promo-hero::after {
+      position: absolute;
+      right: -7rem;
+      bottom: -16rem;
+      width: 30rem;
+      height: 30rem;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 50%;
+      box-shadow: 0 0 0 3rem rgba(255, 255, 255, .035), 0 0 0 6rem rgba(255, 255, 255, .025);
+      content: "";
+    }
+
+    .promo-hero-content { position: relative; z-index: 1; }
+    .promo-kicker { color: #ffd166; font-size: .8rem; font-weight: 800; letter-spacing: .14em; }
+    .promo-hero h1 { max-width: 720px; font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; letter-spacing: -.04em; }
+    .promo-hero p { max-width: 620px; color: rgba(255, 255, 255, .78); font-size: 1.1rem; line-height: 1.75; }
+    .promo-highlight {
+      position: relative;
+      z-index: 1;
+      max-width: 360px;
+      margin-left: auto;
+      padding: 2rem;
+      border: 1px solid rgba(255, 255, 255, .2);
+      border-radius: 1.25rem;
+      color: #fff;
+      background: rgba(255, 255, 255, .1);
+      box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .15);
+      backdrop-filter: blur(12px);
+    }
+
+    .promo-highlight-icon {
+      display: grid;
+      width: 4rem;
+      height: 4rem;
+      place-items: center;
+      border-radius: 1.2rem;
+      color: #172033;
+      background: #ffd166;
+      font-size: 1.8rem;
+    }
+
+    .promo-info-section { background: linear-gradient(180deg, #f3f6fa 0, #fff 280px); }
+    .promo-info-card {
+      height: 100%;
+      padding: 1.75rem;
+      border: 1px solid #e6ebf0;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 8px 26px rgba(13, 35, 57, .07);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .promo-info-card:hover { transform: translateY(-5px); box-shadow: 0 16px 32px rgba(13, 35, 57, .13); }
+    .promo-info-icon {
+      display: grid;
+      width: 3.25rem;
+      height: 3.25rem;
+      margin-bottom: 1.25rem;
+      place-items: center;
+      border-radius: 1rem;
+      color: #0d6efd;
+      background: #eaf2ff;
+      font-size: 1.5rem;
+    }
+
+    .promo-note {
+      border-left: 4px solid #ffc107;
+      border-radius: .5rem;
+      background: #fff8e1;
+    }
+
+    @media (max-width: 991.98px) {
+      .promo-highlight { margin: 2.5rem 0 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .promo-info-card { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="home.html#home">
+        <span class="logo"><img src="Img/Logo.jpeg" alt="Logo Hyundai Rancaekek">
+        </span>
+        <!-- HYUNDAI <span class="text-primary">RANCAEKEK</span> -->
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Tipe_mobil.html">Tipe Mobil</a></li>
+          <li class="nav-item"><a class="nav-link" href="Harga.html">Harga</a></li>
+          <li class="nav-item"><a class="nav-link active" href="Info_dan_Promo.html" aria-current="page">Info &amp; Promo</a></li>
+          <li class="nav-item"><a class="nav-link" href="beli.html">Beli Mobil</a></li>
+          <li class="nav-item"><a class="nav-link" href="home.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="promo" class="promo-hero">
+    <div class="container promo-hero-content">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="promo-kicker text-uppercase"><i class="bi bi-stars me-2" aria-hidden="true"></i>Program Akhir Tahun 2026</span>
+          <h1 class="mt-3 mb-4">Tutup tahun dengan perjalanan yang lebih berkesan.</h1>
+          <p class="mb-4">
+            Temukan program penjualan Hyundai yang sesuai dengan kebutuhan Anda. Tanyakan penawaran,
+            ketersediaan model, dan pilihan pembelian langsung kepada tim kami.
+          </p>
+          <a class="btn btn-warning btn-lg rounded-pill fw-bold px-4" href="home.html#contact">
+            Tanya Promo <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i>
+          </a>
+          <a class="btn btn-outline-light btn-lg rounded-pill px-4 ms-sm-2 mt-2 mt-sm-0" href="Tipe_mobil.html">
+            Lihat Model
+          </a>
+        </div>
+        <div class="col-lg-4">
+          <div class="promo-highlight">
+            <div class="promo-highlight-icon mb-4"><i class="bi bi-gift" aria-hidden="true"></i></div>
+            <span class="small text-uppercase fw-bold text-warning">Edisi Desember 2026</span>
+            <h2 class="h3 fw-bold mt-2">Penawaran spesial</h2>
+            <p class="mb-0">Program dapat berbeda untuk setiap model dan periode. Hubungi kami untuk info terbaru.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="promo-info-section py-5">
+      <div class="container py-lg-4">
+        <div class="text-center mx-auto mb-5" style="max-width: 700px;">
+          <span class="badge rounded-pill text-bg-primary px-3 py-2 mb-3">INFO PENJUALAN</span>
+          <h2 class="display-6 fw-bold">Pilih penawaran yang <span class="text-primary">sesuai</span></h2>
+          <p class="text-secondary mb-0">Diskusikan pilihan pembelian bersama tim Hyundai Rancaekek.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <article class="promo-info-card">
+              <span class="promo-info-icon"><i class="bi bi-car-front" aria-hidden="true"></i></span>
+              <h3 class="h5 fw-bold">Promo model pilihan</h3>
+              <p class="text-secondary">Tanyakan penawaran dan ketersediaan unit untuk model Hyundai yang Anda inginkan.</p>
+              <a class="link-primary fw-semibold text-decoration-none" href="Harga.html">
+                Lihat harga <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col">
+            <article class="promo-info-card">
+              <span class="promo-info-icon"><i class="bi bi-credit-card" aria-hidden="true"></i></span>
+              <h3 class="h5 fw-bold">Pilihan pembiayaan</h3>
+              <p class="text-secondary">Minta simulasi uang muka dan cicilan berdasarkan model, tenor, serta ketentuan pembiayaan.</p>
+              <a class="link-primary fw-semibold text-decoration-none" href="home.html#harga">
+                Info pembiayaan <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col">
+            <article class="promo-info-card">
+              <span class="promo-info-icon"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></span>
+              <h3 class="h5 fw-bold">Tukar tambah</h3>
+              <p class="text-secondary">Konsultasikan proses tukar tambah. Nilai kendaraan mengikuti hasil pemeriksaan dan penilaian.</p>
+              <a class="link-primary fw-semibold text-decoration-none" href="home.html#contact">
+                Konsultasi <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col">
+            <article class="promo-info-card">
+              <span class="promo-info-icon"><i class="bi bi-stars" aria-hidden="true"></i></span>
+              <h3 class="h5 fw-bold">Benefit tambahan</h3>
+              <p class="text-secondary">Tanyakan benefit pembelian yang sedang berlaku beserta syarat dan periode programnya.</p>
+              <a class="link-primary fw-semibold text-decoration-none" href="home.html#contact">
+                Tanya tim kami <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- <div class="promo-note d-flex gap-3 align-items-start p-3 p-md-4 mt-5">
+          <i class="bi bi-info-circle-fill text-warning fs-4" aria-hidden="true"></i>
+          <p class="small text-secondary mb-0">
+            Informasi di halaman ini merupakan panduan konsultasi, bukan jaminan program atau bonus tertentu.
+            Harga, promo, syarat, dan ketersediaan dapat berubah. Konfirmasi detail terbaru kepada dealer sebelum melakukan pemesanan.
+          </p>
+        </div> -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="buy-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="footer-brand" href="home.html">
+            <img src="Img/Logo.jpeg" alt="" width="140" height="38">
+            <span>HYUNDAI RANCAEKEK</span>
+          </a>
+          <p class="footer-copy">Temukan model pilihan dan konsultasikan kebutuhan pembelian Anda bersama tim Hyundai Rancaekek.</p>
+          <a class="footer-whatsapp" href="https://wa.me/62895404955160?text=Halo%20Hyundai%20Rancaekek%2C%20saya%20ingin%20konsultasi."
+            target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Hubungi via WhatsApp
+          </a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="footer-heading">Navigasi</h2>
+          <a href="home.html">Beranda</a>
+          <a href="Tipe_mobil.html">Produk Mobil</a>
+          <a href="#promo">Promo</a>
+          <a href="beli.html#simulasi">Simulasi Kredit</a>
+          <a href="beli.html#test-drive">Test Drive</a>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-heading">Dealer</h2>
+          <p>Jl. Bojongloa, Bojongloa, Kec. Rancaekek, Kabupaten Bandung, Jawa Barat 40394</p>
+          <p>0895404955160</p>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="footer-heading">Media Sosial</h2>
+          <div class="social-links">
+            <span>Instagram</span>
+            <span>Facebook</span>
+            <span>TikTok</span>
+          </div>
+          <small>Tautan resmi media sosial dapat ditambahkan pada data website.</small>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hyundai Rancaekek</span>
+        <span>Harga dan spesifikasi dapat berubah sewaktu-waktu.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kenali Hyundai STARIA Signature 7 dan Signature 9: MPV mewah dengan mesin 2.2 CRDi Diesel, fitur kenyamanan, keselamatan, dan spesifikasi lengkap.">
+    <title>Hyundai STARIA | Hyundai Rancaekek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../home.css">
+    <style>
+        :root {
+            --st-navy: #092d54;
+            --st-blue: #17649a;
+            --st-brass: #a88b6b;
+            --st-ink: #17191c;
+            --st-muted: #69717a;
+            --st-pale: #f4f3f1;
+        }
+        html { scroll-behavior: smooth; }
+        body { color: var(--st-ink); background: #fff; }
+        .navbar.navbar-over-hero { background: rgba(8,24,42,.82)!important; backdrop-filter: blur(12px); }
+        .navbar { transition: background-color .25s ease, backdrop-filter .25s ease; }
+        .st-hero { position:relative; min-height:650px; height:min(790px,92vh); overflow:hidden; color:#fff; background:#101a24; }
+        .st-hero::before { position:absolute; inset:0; content:""; background:linear-gradient(90deg,rgba(3,14,25,.82),rgba(3,14,25,.34) 65%,rgba(3,14,25,.12)),linear-gradient(0deg,rgba(3,14,25,.4),transparent 58%),url("https://www.hyundai.com/eu/en/models/new-staria-hybrid.thumb.800.480.png?ck=1747997643") center 56%/cover; }
+        .hero-content { position:relative; z-index:1; display:flex; min-height:inherit; flex-direction:column; justify-content:center; padding-top:6rem; padding-bottom:5rem; }
+        .hero-kicker,.section-kicker { color:#c9ad8d; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+        .hero-content h1 { max-width:760px; margin:.6rem 0 1rem; font-size:clamp(3.2rem,8vw,6.8rem); font-weight:800; letter-spacing:-.06em; line-height:.96; }
+        .hero-content p { max-width:650px; color:rgba(255,255,255,.86); font-size:clamp(1rem,2vw,1.25rem); line-height:1.7; }
+        .btn-st { --bs-btn-color:#fff; --bs-btn-bg:var(--st-blue); --bs-btn-border-color:var(--st-blue); --bs-btn-hover-bg:#124d77; --bs-btn-hover-border-color:#124d77; --bs-btn-padding-x:1.25rem; --bs-btn-padding-y:.8rem; font-weight:700; }
+        .btn-st-outline { color:#fff; border-color:rgba(255,255,255,.7); font-weight:700; }
+        .btn-st-outline:hover { color:var(--st-navy); background:#fff; border-color:#fff; }
+        .st-section { padding:clamp(3.5rem,7vw,6rem) 0; scroll-margin-top:84px; }
+        .st-section.bg-soft { background:var(--st-pale); }
+        .section-heading { max-width:850px; margin:0 auto 2.7rem; text-align:center; }
+        .section-heading h2 { margin:.55rem 0 .8rem; font-size:clamp(2rem,4vw,3.4rem); font-weight:800; letter-spacing:-.045em; }
+        .section-heading p { margin:0; color:var(--st-muted); font-size:1.05rem; line-height:1.75; }
+        .quick-specs { position:relative; z-index:2; margin-top:-42px; }
+        .quick-specs-inner { padding:1.4rem; border:1px solid rgba(9,36,66,.08); border-radius:1.25rem; background:#fff; box-shadow:0 18px 50px rgba(6,27,49,.12); }
+        .quick-spec { height:100%; padding:.5rem 1rem; border-right:1px solid #e8ebee; }
+        .quick-spec:last-child { border:0; }
+        .quick-spec i { color:var(--st-blue); font-size:1.35rem; }
+        .quick-spec strong { display:block; margin-top:.45rem; font-size:1.05rem; }
+        .quick-spec span { color:var(--st-muted); font-size:.85rem; }
+        .info-card,.seat-card { height:100%; border:1px solid #e5e9ed; border-radius:1rem; background:#fff; }
+        .info-card { padding:1.55rem; }
+        .info-icon { display:grid; width:3rem; height:3rem; place-items:center; margin-bottom:1rem; border-radius:.9rem; color:var(--st-navy); background:#f0e9e1; font-size:1.35rem; }
+        .info-card h3 { font-size:1.08rem; font-weight:800; }
+        .info-card p { margin:0; color:var(--st-muted); line-height:1.65; }
+        .seat-card { overflow:hidden; }
+        .seat-card-head { padding:1.6rem; color:#fff; background:linear-gradient(135deg,#102d48,#1d5276); }
+        .seat-card-head.gold { background:linear-gradient(135deg,#34302c,#8b7157); }
+        .seat-number { display:flex; align-items:baseline; gap:.6rem; }
+        .seat-number strong { font-size:4rem; line-height:1; }
+        .seat-number span { font-size:1.15rem; font-weight:700; }
+        .seat-card-body { padding:1.5rem; }
+        .seat-card-body p { color:var(--st-muted); line-height:1.65; }
+        .seat-card-body ul { margin-bottom:0; padding-left:1.2rem; color:#424a52; line-height:1.8; }
+        .feature-card { height:100%; padding:1.6rem; border-radius:1rem; background:#fff; box-shadow:0 8px 26px rgba(15,36,57,.05); }
+        .feature-card h3 { font-size:1.08rem; font-weight:800; }
+        .feature-card p { margin:0; color:var(--st-muted); line-height:1.65; }
+        .performance-panel { height:100%; padding:2rem; border-radius:1.2rem; color:#fff; background:linear-gradient(145deg,#092d54,#0b5782); }
+        .performance-panel .power-number { font-size:clamp(3rem,6vw,5rem); font-weight:800; line-height:1; }
+        .performance-panel .power-unit { color:rgba(255,255,255,.78); }
+        .performance-panel hr { border-color:rgba(255,255,255,.25); }
+        .table-shell { overflow:hidden; border:1px solid #e3e7eb; border-radius:1rem; background:#fff; box-shadow:0 8px 26px rgba(15,36,57,.04); }
+        .st-table { min-width:850px; margin:0; }
+        .st-table thead th { position:sticky; top:0; z-index:1; padding:.9rem .75rem; color:#fff; background:var(--st-navy); font-size:.82rem; white-space:nowrap; }
+        .st-table td,.st-table th { padding:.72rem .75rem; vertical-align:middle; }
+        .st-table tbody th { min-width:250px; font-weight:600; }
+        .st-table td { min-width:130px; text-align:center; }
+        .st-table .category-row th { color:var(--st-navy); background:#eee9e3; font-size:.8rem; letter-spacing:.04em; text-transform:uppercase; }
+        .yes { color:#087c61; font-weight:800; }
+        .no { color:#aab1b8; }
+        .value { color:#37424c; font-size:.84rem; line-height:1.45; }
+        .color-swatch { display:inline-block; width:2.1rem; height:2.1rem; margin-right:.5rem; vertical-align:middle; border:1px solid #d6d9dc; border-radius:50%; }
+        .data-note { padding:1rem 1.2rem; border-left:4px solid var(--st-brass); border-radius:.5rem; color:#47515a; background:#f5f0eb; font-size:.9rem; }
+        .warranty-card { height:100%; padding:1.5rem; border:1px solid #e3e7eb; border-radius:1rem; background:#fff; }
+        .warranty-card strong { display:block; margin-top:.5rem; color:var(--st-navy); font-size:1.35rem; }
+        .st-footer { padding:2.5rem 0; color:#d7e0e8; background:#101c28; }
+        @media(max-width:767.98px) {
+            .st-hero { min-height:590px; height:88vh; }
+            .st-hero::before { background-position:58% center; }
+            .hero-content { padding-right:1.5rem; padding-left:1.5rem; }
+            .hero-content h1 { font-size:clamp(2.8rem,12vw,4.2rem); }
+            .quick-spec { padding:.7rem; border:0; }
+        }
+        @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:.01ms!important; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navigasi utama">
+        <div class="container">
+            <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama"><span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-st btn-sm" href="../Contact.html">Minta Penawaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="st-hero" id="beranda" aria-label="Hyundai STARIA">
+            <div class="container hero-content">
+                <span class="hero-kicker">Where luxe begins</span>
+                <h1>Hyundai STARIA</h1>
+                <p>Saatnya menikmati perjalanan istimewa dengan kemewahan, ruang lapang, dan kenyamanan yang terinspirasi dari pengalaman kelas satu.</p>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a class="btn btn-st" href="#varian">Jelajahi STARIA</a>
+                    <a class="btn btn-st-outline" href="../Contact.html">Hubungi Dealer</a>
+                </div>
+                <small class="mt-4 text-white-50">Tampilan kendaraan dapat berbeda dari unit yang tersedia di Indonesia.</small>
+            </div>
+        </section>
+
+        <div class="container quick-specs" aria-label="Ringkasan STARIA">
+            <div class="quick-specs-inner"><div class="row g-2">
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-fuel-pump"></i><strong>2.2 CRDi</strong><span>Mesin diesel</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-speedometer2"></i><strong>177 PS</strong><span>Tenaga maksimum</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-people"></i><strong>7 / 9 seater</strong><span>Signature 7 &amp; Signature 9</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-gear"></i><strong>8-speed A/T</strong><span>Electronic Shift-by-wire</span></div></div>
+            </div></div>
+        </div>
+
+        <section class="st-section" id="varian">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Pilihan konfigurasi</span><h2>Ruang untuk perjalanan Anda.</h2><p>STARIA hadir dalam dua pilihan kabin. Pilih kenyamanan premium untuk tujuh penumpang, atau tata kursi fleksibel yang memuat hingga sembilan penumpang.</p></div>
+                <div class="row g-4">
+                    <div class="col-lg-6"><article class="seat-card">
+                        <div class="seat-card-head gold"><div class="seat-number"><strong>7</strong><span>Seater · Signature 7</span></div></div>
+                        <div class="seat-card-body"><h3 class="h5 fw-bold">Premium Relaxation Seat</h3><p>Kenyamanan baris kedua dirancang untuk menemani perjalanan panjang dengan posisi duduk yang lebih santai.</p><ul><li>Kursi baris kedua dengan pengaturan 8 arah dan leg support</li><li>Tombol one-touch dan fitur peredam getaran</li><li>Heated seat baris depan dan kedua; ventilated seat baris kedua</li></ul></div>
+                    </article></div>
+                    <div class="col-lg-6"><article class="seat-card">
+                        <div class="seat-card-head"><div class="seat-number"><strong>9</strong><span>Seater · Signature 9</span></div></div>
+                        <div class="seat-card-body"><h3 class="h5 fw-bold">Swiveling Independent Seat</h3><p>Konfigurasi independen yang fleksibel memberi ruang bagi keluarga besar dan memudahkan penyesuaian kabin.</p><ul><li>Kursi independen baris kedua dapat diputar hingga 180°</li><li>Pengaturan kursi 4 arah: geser dan sudut sandaran</li><li>Tujuh port USB charging dari depan hingga belakang</li></ul></div>
+                    </article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="st-section bg-soft" id="kenyamanan">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Convenience at its best</span><h2>Kenyamanan yang terasa praktis.</h2><p>Detail kabin dan kemudahan akses mendukung pengalaman berkendara yang nyaman, baik untuk perjalanan harian maupun jarak jauh.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-door-open"></i></div><h3>Smart Power Sliding Door</h3><p>Pintu geser dapat terbuka otomatis saat smart key berada bersama Anda. Tersedia pada Signature 7 dan 9.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-speaker"></i></div><h3>Sistem audio premium</h3><p>Signature 7 dilengkapi BOSE® Premium 12-speaker; Signature 9 menggunakan sistem audio 6-speaker.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-box-seam"></i></div><h3>Smart Power Tailgate</h3><p>Pintu bagasi terbuka otomatis saat Anda mendekat dan menutup saat Anda menjauh dengan smart key.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-arrows-move"></i></div><h3>Long Sliding Seats</h3><p>Jarak geser kursi belakang membantu menyediakan ruang bagasi tambahan sesuai kebutuhan.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-sun"></i></div><h3>Dual sunroof</h3><p>Dual sunroof dengan fitur tilt dan slide elektrik di bagian depan tersedia di kedua varian.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-display"></i></div><h3>Layar dan instrument cluster</h3><p>Layar sentuh 8 inci dengan integrasi smartphone. Cluster TFT LCD 10,25 inci pada Signature 7 atau 4,2 inci pada Signature 9.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-lightbulb"></i></div><h3>Ambient Mood Lighting</h3><p>Pencahayaan kabin LED menambah suasana nyaman di dalam STARIA.</p></article></div>
+                    <div class="col-md-6 col-xl-3"><article class="info-card"><div class="info-icon"><i class="bi bi-phone"></i></div><h3>Pengisian daya</h3><p>Wireless phone charging tersedia di kedua varian. Jumlah port USB: 5 pada Signature 7 dan 7 pada Signature 9.</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="st-section" id="performa">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Powerful performance</span><h2>Tenaga mantap, kendali intuitif.</h2><p>Mesin diesel 2.2 CRDi dipadukan dengan transmisi otomatis 8-speed Electronic Shift-by-wire. Pilih karakter berkendara melalui mode COMFORT, ECO, SPORT, atau SMART.</p></div>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-7"><div class="row g-4 h-100">
+                        <div class="col-sm-6"><div class="performance-panel"><span class="section-kicker">Mesin</span><h3 class="h4 mt-2">2.2 CRDi Diesel</h3><hr><div class="power-number">177</div><div class="power-unit">PS / 3.800 rpm · tenaga maksimum</div><hr><div class="power-number">430</div><div class="power-unit">Nm / 1.500–2.500 rpm · torsi maksimum</div></div></div>
+                        <div class="col-sm-6"><article class="info-card h-100"><div class="info-icon"><i class="bi bi-gear-wide-connected"></i></div><h3>8-speed Automatic Shift-by-wire</h3><p>Transmisi elektronik membantu menghasilkan perpindahan gigi yang halus dan efisien.</p><hr><h3 class="mt-4">Drive Mode</h3><p>COMFORT untuk penggunaan sehari-hari, ECO untuk efisiensi, SPORT untuk performa, dan SMART yang menyesuaikan perpindahan gigi dengan pola berkendara.</p></article></div>
+                    </div></div>
+                    <div class="col-lg-5"><div class="info-card h-100"><span class="section-kicker">Konfigurasi mesin</span><h3 class="h4 fw-bold mt-2">Diesel 4-silinder segaris</h3><p>Kapasitas mesin 2.199 cc dengan sistem transmisi Electronic Shift-by-wire 8-speed A/T.</p><div class="row g-3 mt-3"><div class="col-6"><div class="p-3 rounded-3 bg-light"><strong class="d-block">MacPherson</strong><span class="small text-secondary">Suspensi depan</span></div></div><div class="col-6"><div class="p-3 rounded-3 bg-light"><strong class="d-block">Multi-link</strong><span class="small text-secondary">Suspensi belakang</span></div></div><div class="col-6"><div class="p-3 rounded-3 bg-light"><strong class="d-block">235/55R18</strong><span class="small text-secondary">Ukuran ban</span></div></div><div class="col-6"><div class="p-3 rounded-3 bg-light"><strong class="d-block">18 inci</strong><span class="small text-secondary">Velg alloy</span></div></div></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="st-section bg-soft" id="keselamatan">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Smart intelligent safety</span><h2>Perlindungan untuk perjalanan.</h2><p>STARIA dilengkapi fitur keselamatan aktif dan pasif. Ketersediaan beberapa fitur bantuan pengemudi berbeda menurut varian.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-cone-striped"></i></div><h3>Forward Collision-avoidance Assist</h3><p>Mendeteksi potensi benturan dari depan dan dapat membantu melakukan pengereman darurat. Tersedia pada Signature 7.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-camera-video"></i></div><h3>Surround View Monitor</h3><p>Empat kamera membantu menampilkan kondisi di sekitar kendaraan. Tersedia pada kedua varian.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-signpost"></i></div><h3>LKA &amp; LFA</h3><p>Lane Keeping Assist dan Lane Following Assist membantu menjaga kendaraan tetap berada di jalurnya. Tersedia pada Signature 7.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-car-front"></i></div><h3>Blind-spot View Monitor</h3><p>Tampilan kamera area blind spot muncul pada instrument cluster. Tersedia pada Signature 7.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-shield-check"></i></div><h3>Perangkat keselamatan</h3><p>ABS, ESC, CSC, VSM, HAC, Multi-collision Brake, dan enam airbags tersedia pada Signature 7 dan 9.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="feature-card"><div class="info-icon"><i class="bi bi-person-check"></i></div><h3>Perlindungan penumpang</h3><p>ISOFIX tersedia di baris kedua pada Signature 7, dan di baris kedua serta ketiga pada Signature 9.</p></article></div>
+                </div>
+                <p class="data-note mt-4 mb-0">Fitur keselamatan bekerja sebagai sistem pendukung. Pengemudi harus tetap fokus dan berhati-hati selama berkendara. FCA, LKA, LFA, BVM, HBA, dan DAW hanya tersedia pada STARIA Signature 7.</p>
+            </div>
+        </section>
+
+        <section class="st-section" id="warna">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Warna &amp; detail</span><h2>Karakter premium di setiap detail.</h2><p>STARIA memadukan pilihan warna eksterior elegan dengan detail interior dan aksen Brass Chrome.</p></div>
+                <div class="row g-4">
+                    <div class="col-lg-6"><div class="info-card h-100"><h3>Warna eksterior</h3><div class="d-flex flex-column gap-3 mt-4"><div><span class="color-swatch" style="background:#eeeae2"></span>Creamy White</div><div><span class="color-swatch" style="background:#17191b"></span>Abyss Black Pearl</div><div><span class="color-swatch" style="background:#aaaeb0"></span>Shimmering Silver Metallic</div></div><hr><p>Aksen Tinted Brass Chrome Bumper dan grille Brass Chrome melengkapi tampilan Signature.</p></div></div>
+                    <div class="col-lg-6"><div class="info-card h-100"><h3>Warna interior</h3><div class="d-flex flex-column gap-3 mt-4"><div><span class="color-swatch" style="background:linear-gradient(135deg,#986d58 0 50%,#342a27 50%)"></span>Brown Two-tone Embroidered Leather</div><div><span class="color-swatch" style="background:#262a2e"></span>Black One-tone Embroidered Leather</div></div><hr><p>Roda alloy Black Glossy 18 inci, setir berlapis kulit, dan sistem AC otomatis penuh melengkapi kabin.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="st-section bg-soft" id="spesifikasi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Specifications</span><h2>Spesifikasi STARIA.</h2><p>Ringkasan spesifikasi STARIA Signature 7 dan Signature 9 berdasarkan brosur Hyundai STARIA Januari 2025.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped st-table">
+                        <thead><tr><th>Spesifikasi</th><th>Signature 7</th><th>Signature 9</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="3">Mesin &amp; transmisi</th></tr>
+                            <tr><th>Tipe mesin</th><td colspan="2">2.2 CRDi Diesel · Inline 4-Cylinders</td></tr>
+                            <tr><th>Kapasitas mesin</th><td colspan="2">2.199 cc</td></tr>
+                            <tr><th>Tenaga maksimum</th><td colspan="2">177 PS / 3.800 rpm</td></tr>
+                            <tr><th>Torsi maksimum</th><td colspan="2">430 Nm / 1.500–2.500 rpm</td></tr>
+                            <tr><th>Transmisi</th><td colspan="2">Electronic Shift-by-wire 8-speed A/T</td></tr>
+                            <tr class="category-row"><th colspan="3">Rem, suspensi &amp; roda</th></tr>
+                            <tr><th>Rem depan</th><td colspan="2">18 inci, Φ345 × 30 mm</td></tr>
+                            <tr><th>Rem belakang</th><td colspan="2">17 inci, Φ325 × 20 mm</td></tr>
+                            <tr><th>Suspensi depan / belakang</th><td colspan="2">MacPherson Struts / Multi-link</td></tr>
+                            <tr><th>Dimensi velg</th><td colspan="2">7,0J × 18 inci</td></tr>
+                            <tr><th>Ukuran ban</th><td colspan="2">235/55R18</td></tr>
+                            <tr class="category-row"><th colspan="3">Dimensi kabin (baris 1 / 2 / 3 / 4)</th></tr>
+                            <tr><th>Head room</th><td>1.060 / 1.111 / 991 mm</td><td>1.064 / 1.084 / 1.081 / 991 mm</td></tr>
+                            <tr><th>Leg room</th><td>1.027 / 1.400 / 1.256 mm</td><td>1.027 / 1.025 / 886 / 915 mm</td></tr>
+                            <tr><th>Shoulder room</th><td>1.831 / 1.672 / 1.618 mm</td><td>1.831 / 1.789 / 1.645 / 1.618 mm</td></tr>
+                            <tr class="category-row"><th colspan="3">Dimensi kendaraan</th></tr>
+                            <tr><th>Panjang keseluruhan</th><td colspan="2">5.253 mm</td></tr>
+                            <tr><th>Lebar keseluruhan</th><td colspan="2">1.997 mm</td></tr>
+                            <tr><th>Tinggi keseluruhan</th><td colspan="2">1.990 mm</td></tr>
+                            <tr><th>Wheelbase</th><td colspan="2">3.273 mm</td></tr>
+                            <tr><th>Wheel tread depan / belakang</th><td colspan="2">1.721 / 1.732 mm</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="st-section" id="equipment">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Equipment</span><h2>Bandingkan kelengkapan.</h2><p>Ringkasan fitur yang tersedia pada masing-masing varian STARIA.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped st-table">
+                        <thead><tr><th>Fitur</th><th>Signature 7</th><th>Signature 9</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="3">Performa &amp; eksterior</th></tr>
+                            <tr><th>Paddle shifter, push-button gear selector, cruise control, EPB with Auto Hold</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Full LED headlamps &amp; LED Dynamic Welcoming Light</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Power adjustable heated mirrors with power folding</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Smart Power Sliding Doors &amp; Smart Power Tailgate</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Dual sunroof &amp; rear spoiler with LED stop lamp</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Parametric Pixel Lights (LED rear combination lamps)</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="3">Interior &amp; kenyamanan</th></tr>
+                            <tr><th>Remote engine start &amp; full automatic climate control</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>TFT LCD instrument cluster</th><td class="value">10,25 inci</td><td class="value">4,2 inci</td></tr>
+                            <tr><th>Premium leather upholstery &amp; ambient mood lighting</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>2nd-row Premium Relaxation Seat, 8-way adjustment &amp; leg support</th><td class="yes">●</td><td class="no">–</td></tr>
+                            <tr><th>2nd-row Swiveling Independent Seat, 4-way adjustment</th><td class="no">–</td><td class="yes">●</td></tr>
+                            <tr><th>Heated seat</th><td class="value">Depan &amp; baris 2</td><td class="no">–</td></tr>
+                            <tr><th>Ventilated seat</th><td class="value">Baris 2</td><td class="no">–</td></tr>
+                            <tr><th>USB charging port</th><td class="value">5 port</td><td class="value">7 port</td></tr>
+                            <tr><th>Wireless phone charging &amp; manual window curtains baris 2/3</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="3">Keselamatan</th></tr>
+                            <tr><th>ABS, ESC, CSC, VSM, HAC, MCB &amp; 6 airbags</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>High Beam Assist (HBA)</th><td class="yes">●</td><td class="no">–</td></tr>
+                            <tr><th>Forward Collision-avoidance Assist (FCA)</th><td class="yes">●</td><td class="no">–</td></tr>
+                            <tr><th>Lane Keeping Assist (LKA) &amp; Lane Following Assist (LFA)</th><td class="yes">●</td><td class="no">–</td></tr>
+                            <tr><th>Driver Attention Warning (DAW) &amp; Blind-spot View Monitor (BVM)</th><td class="yes">●</td><td class="no">–</td></tr>
+                            <tr><th>Surround View Monitor (SVM) &amp; Rear Occupant Alert</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>ISOFIX</th><td class="value">Baris 2</td><td class="value">Baris 2 &amp; 3</td></tr>
+                            <tr class="category-row"><th colspan="3">Audio &amp; keamanan</th></tr>
+                            <tr><th>Layar sentuh 8 inci, Bluetooth &amp; integrasi smartphone</th><td class="yes">●</td><td class="yes">●</td></tr>
+                            <tr><th>Sistem audio</th><td class="value">BOSE® 12-speaker</td><td class="value">6-speaker</td></tr>
+                            <tr><th>Smart Key, immobilizer, central door lock &amp; alarm</th><td class="yes">●</td><td class="yes">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-secondary mt-3 mb-0">Keterangan: ● tersedia · – tidak tersedia. Informasi dirangkum dari brosur STARIA Januari 2025.</p>
+            </div>
+        </section>
+
+        <section class="st-section bg-soft" id="purna-jual">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai Hadir Untukmu</span><h2>Dukungan setelah pembelian.</h2><p>Hyundai menyediakan program layanan purna jual dan jaringan dealer resmi untuk menemani perjalanan Anda.</p></div>
+                <div class="row g-4 mb-5">
+                    <div class="col-md-6"><div class="warranty-card"><span class="section-kicker">Garansi kendaraan</span><strong>4 tahun / 100.000 km</strong><span class="small text-secondary">Mana yang tercapai terlebih dahulu.</span></div></div>
+                    <div class="col-md-6"><div class="warranty-card"><span class="section-kicker">Gratis servis berkala</span><strong>4 tahun / 60.000 km</strong><span class="small text-secondary">Gratis jasa dan suku cadang servis berkala, mana yang tercapai terlebih dahulu.</span></div></div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-telephone"></i></div><h3>Call Center 24 jam</h3><p>Hubungi Hyundai Call Center bebas pulsa di <strong>0 800 1 878 878</strong>.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-tools"></i></div><h3>Bantuan di perjalanan</h3><p>Roadside Assistance, Take Me Home, dan jaminan ketersediaan suku cadang asli.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-wrench-adjustable"></i></div><h3>Servis Hyundai</h3><p>Mobile Service dan layanan Body &amp; Paint dengan syarat dan ketentuan berlaku.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-geo-alt"></i></div><h3>Dealer resmi</h3><p>Hubungi dealer Hyundai terdekat untuk informasi produk dan layanan terbaru.</p></article></div>
+                </div>
+                <p class="data-note mt-4 mb-0">Spesifikasi, fitur, dan kelengkapan dapat berubah tanpa pemberitahuan. Warna pada layar dapat berbeda dari warna kendaraan sebenarnya.</p>
+                <div class="text-center mt-5"><h3 class="h4 fw-bold">Siap merasakan Hyundai STARIA?</h3><p class="text-secondary">Hubungi Hyundai Rancaekek untuk penawaran dan informasi ketersediaan unit.</p><a class="btn btn-st" href="../Contact.html">Hubungi kami <i class="bi bi-arrow-right ms-2"></i></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="st-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div><strong>Hyundai Rancaekek</strong><div class="small">Informasi STARIA dirangkum dari brosur Hyundai STARIA, Januari 2026.</div></div>
+            <div class="small">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan.</div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.querySelector(".navbar");
+        const hero = document.querySelector(".st-hero");
+        function updateNavbarBackdrop() {
+            navbar.classList.toggle("navbar-over-hero", hero.getBoundingClientRect().bottom > navbar.offsetHeight);
+        }
+        window.addEventListener("scroll", updateNavbarBackdrop, { passive:true });
+        window.addEventListener("resize", updateNavbarBackdrop);
+        updateNavbarBackdrop();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
