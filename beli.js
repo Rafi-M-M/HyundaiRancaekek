@@ -121,7 +121,7 @@ const financePrograms = [
 // Offer rows are [tenor in months, TDP, installment/payment, settlement], in rupiah.
 const financeOfferData = [
   {
-    id: "neira-essential", name: "Neira Essential", price: 388600000,
+    id: "neira-essential", unit: "Neira", model: "Essential", price: 388600000,
     offers: {
       pause: [[12, 197300000, null, 221993000]],
       staged: [[24, 197300000, 122522000, 122522000]],
@@ -131,7 +131,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "neira-style", name: "Neira Style", price: 408600000,
+    id: "neira-style", unit: "Neira", model: "Style", price: 408600000,
     offers: {
       pause: [[12, 207300000, null, 229814000]],
       staged: [[24, 207300000, 126754000, 126754000]],
@@ -141,7 +141,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "neira-prime", name: "Neira Prime", price: 448600000,
+    id: "neira-prime", unit: "Neira", model: "Prime", price: 448600000,
     offers: {
       pause: [[12, 227300000, null, 252294000]],
       staged: [[24, 227300000, 139142000, 139142000]],
@@ -151,7 +151,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "stargazer-cartenz-x-prime", name: "STARGAZER Cartenz X Prime Package IVT", price: 386000000,
+    id: "stargazer-cartenz-x-prime", unit: "STARGAZER Cartenz X", model: "Prime Package IVT", price: 386000000,
     offers: {
       pause: [[12, 196000000, null, 220509000]],
       staged: [[24, 196000000, 121704000, 121704000]],
@@ -161,7 +161,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "stargazer-cartenz-trend-ivt", name: "STARGAZER Cartenz Trend IVT", price: 257400000,
+    id: "stargazer-cartenz-trend-ivt", unit: "STARGAZER Cartenz", model: "Trend IVT", price: 257400000,
     offers: {
       pause: [[12, 131700000, null, 147104000]],
       staged: [[24, 131700000, 81226000, 81226000]],
@@ -171,7 +171,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "stargazer-cartenz-trend-mt", name: "STARGAZER Cartenz Trend MT", price: 242400000,
+    id: "stargazer-cartenz-trend-mt", unit: "STARGAZER Cartenz", model: "Trend MT", price: 242400000,
     offers: {
       pause: [[12, 124200000, null, 138542000]],
       staged: [[24, 124200000, 76504000, 76504000]],
@@ -181,7 +181,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "stargazer-cartenz-smart-non-hss", name: "STARGAZER Cartenz Smart Non HSS IVT", price: 286000000,
+    id: "stargazer-cartenz-smart-non-hss", unit: "STARGAZER Cartenz", model: "Smart Non HSS IVT", price: 286000000,
     offers: {
       pause: [[12, 146000000, null, 163429000]],
       staged: [[24, 146000000, 90228000, 90228000]],
@@ -191,7 +191,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "stargazer-cartenz-prime-hss", name: "STARGAZER Cartenz Prime HSS IVT", price: 319000000,
+    id: "stargazer-cartenz-prime-hss", unit: "STARGAZER Cartenz", model: "Prime HSS IVT", price: 319000000,
     offers: {
       pause: [[12, 162500000, null, 182266000]],
       staged: [[24, 162500000, 100615000, 100615000]],
@@ -201,7 +201,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "creta-fl-prime", name: "CRETA FL Prime 1.5 IVT 1 Tone", price: 439500000,
+    id: "creta-fl-prime", unit: "CRETA", model: "FL Prime 1.5 IVT 1 Tone", price: 439500000,
     offers: {
       pause: [[12, 222750000, null, 247179000]],
       staged: [[24, 222750000, 136324000, 136324000]],
@@ -211,7 +211,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "creta-fl-n-line", name: "CRETA FL N-Line", price: 474000000,
+    id: "creta-fl-n-line", unit: "CRETA", model: "FL N-Line", price: 474000000,
     offers: {
       pause: [[12, 240000000, null, 266568000]],
       staged: [[24, 240000000, 144974000, 144974000]],
@@ -221,7 +221,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "santa-fe-hev-calligraphy", name: "All New SANTA FE HEV Calligraphy", price: 915700000,
+    id: "santa-fe-hev-calligraphy", unit: "SANTA FE", model: "HEV Calligraphy", price: 915700000,
     offers: {
       pause: [[12, 460850000, null, 513430000]],
       staged: [[24, 460850000, 279087000, 279087000]],
@@ -231,7 +231,7 @@ const financeOfferData = [
     }
   },
   {
-    id: "palisade-hev-calligraphy", name: "PALISADE HEV Calligraphy", price: 1322000000,
+    id: "palisade-hev-calligraphy", unit: "PALISADE", model: "HEV Calligraphy", price: 1322000000,
     offers: {
       pause: [[12, 664000000, null, 741161000]],
       staged: [[24, 664000000, 401860000, 401860000]],
@@ -381,11 +381,14 @@ function updateWhatsAppLinks() {
 }
 
 function setupSimulation() {
-  const carSelect = document.querySelector("#simulationCar");
+  const unitSelect = document.querySelector("#simulationUnit");
+  const modelSelect = document.querySelector("#simulationModel");
   const priceInput = document.querySelector("#simulationPrice");
   const discountInput = document.querySelector("#simulationDiscount");
   const schemeSelect = document.querySelector("#simulationScheme");
   const loanTermSelect = document.querySelector("#loanTerm");
+  const resultBaseDownPayment = document.querySelector("#resultBaseDownPayment");
+  const resultDiscount = document.querySelector("#resultDiscount");
   const resultDownPayment = document.querySelector("#resultDownPayment");
   const resultInstallment = document.querySelector("#resultInstallment");
   const resultSettlement = document.querySelector("#resultSettlement");
@@ -398,6 +401,8 @@ function setupSimulation() {
   const programById = new Map(financePrograms.map((program) => [program.id, program]));
 
   function resetResults() {
+    resultBaseDownPayment.textContent = "-";
+    resultDiscount.textContent = "-";
     resultDownPayment.textContent = "-";
     resultInstallment.textContent = "-";
     resultSettlement.textContent = "-";
@@ -410,7 +415,7 @@ function setupSimulation() {
   }
 
   function updateSchemes() {
-    const offer = offerById.get(carSelect.value);
+    const offer = offerById.get(modelSelect.value);
     schemeSelect.innerHTML = '<option value="">Pilih skema pembayaran</option>';
     loanTermSelect.innerHTML = '<option value="">Pilih skema pembayaran terlebih dahulu</option>';
     loanTermSelect.disabled = true;
@@ -426,8 +431,17 @@ function setupSimulation() {
     });
   }
 
+  function updateModels() {
+    const offers = financeOfferData.filter((offer) => offer.unit === unitSelect.value);
+    modelSelect.innerHTML = '<option value="">Pilih model</option>' +
+      offers.map((offer) =>
+        `<option value="${offer.id}">${escapeHtml(offer.model)}</option>`
+      ).join("");
+    modelSelect.disabled = offers.length === 0;
+  }
+
   function updateTerms() {
-    const offer = offerById.get(carSelect.value);
+    const offer = offerById.get(modelSelect.value);
     const program = programById.get(schemeSelect.value);
     const entries = offer?.offers[schemeSelect.value] || [];
     loanTermSelect.innerHTML = '<option value="">Pilih tenor</option>';
@@ -440,19 +454,19 @@ function setupSimulation() {
   }
 
   function calculate() {
-    const offer = offerById.get(carSelect.value);
+    const offer = offerById.get(modelSelect.value);
     const program = programById.get(schemeSelect.value);
     const entry = offer?.offers[schemeSelect.value]
       ?.find(([term]) => term === Number(loanTermSelect.value));
 
     resetResults();
-    resultDownPaymentLabel.textContent = "Total DP / TDP";
+    resultDownPaymentLabel.textContent = "TDP setelah diskon";
     resultInstallmentLabel.textContent = "Cicilan";
     resultSettlementLabel.textContent = "Pelunasan";
     priceInput.value = offer ? formatRupiah(offer.price) : "";
 
     if (!offer) {
-      setStatus("Pilih model dan trim untuk melihat skema yang tersedia.");
+      setStatus("Pilih nama unit dan model untuk melihat skema yang tersedia.");
       return;
     }
     if (!program) {
@@ -473,7 +487,9 @@ function setupSimulation() {
     }
 
     const discountedDownPayment = downPayment - discount;
-    resultDownPaymentLabel.textContent = discount > 0 ? "TDP setelah diskon" : "Total DP / TDP";
+    resultBaseDownPayment.textContent = formatRupiah(downPayment);
+    resultDiscount.textContent = discount > 0 ? `- ${formatRupiah(discount)}` : formatRupiah(0);
+    resultDownPaymentLabel.textContent = "TDP setelah diskon";
     resultDownPayment.textContent = formatRupiah(discountedDownPayment);
     resultSettlement.textContent = settlement ? formatRupiah(settlement) : "Tidak ada";
 
@@ -509,12 +525,16 @@ function setupSimulation() {
     resultTotal.textContent = formatRupiah(total);
   }
 
-  carSelect.innerHTML = '<option value="">Pilih model &amp; trim</option>' +
-    financeOfferData.map((offer) =>
-      `<option value="${offer.id}">${escapeHtml(offer.name)} · ${formatRupiah(offer.price)}</option>`
-    ).join("");
+  const units = [...new Set(financeOfferData.map((offer) => offer.unit))];
+  unitSelect.innerHTML = '<option value="">Pilih nama unit</option>' +
+    units.map((unit) => `<option value="${escapeHtml(unit)}">${escapeHtml(unit)}</option>`).join("");
 
-  carSelect.addEventListener("change", () => {
+  unitSelect.addEventListener("change", () => {
+    updateModels();
+    updateSchemes();
+    calculate();
+  });
+  modelSelect.addEventListener("change", () => {
     updateSchemes();
     calculate();
   });
@@ -537,14 +557,26 @@ function submitToWhatsApp(form, messageBuilder) {
 }
 
 function setupForms() {
-  fillCarSelect(document.querySelector("#buyerCar"));
+  const purchaseCarSelect = document.querySelector("#buyerCar");
+  const purchaseVariantSelect = document.querySelector("#buyerVariant");
+  fillCarSelect(purchaseCarSelect);
   fillCarSelect(document.querySelector("#testCar"));
+
+  purchaseCarSelect.addEventListener("change", () => {
+    const car = carById.get(purchaseCarSelect.value);
+    purchaseVariantSelect.innerHTML = '<option value="">Pilih tipe kendaraan</option>' +
+      (car?.variants.map((variant) =>
+        `<option value="${escapeHtml(variant.name)}">${escapeHtml(variant.name)}</option>`
+      ).join("") || "");
+    purchaseVariantSelect.disabled = !car;
+  });
 
   submitToWhatsApp(document.querySelector("#purchaseForm"), (formData) => [
     "Halo Hyundai Rancaekek, saya ingin mengajukan permintaan pembelian mobil.",
     `Nama: ${formData.get("name")}`,
     `Nomor WhatsApp: ${formData.get("phone")}`,
     `Mobil: ${carById.get(formData.get("car"))?.name || formData.get("car")}`,
+    `Tipe: ${formData.get("variant")}`,
     `Warna: ${formData.get("color") || "Belum ditentukan"}`,
     `Pembayaran: ${formData.get("payment")}`,
     `Kota domisili: ${formData.get("city")}`,

@@ -118,7 +118,7 @@
         <div class="section-heading">
           <span class="section-kicker">HYUNDAI FINANCE</span>
           <h2>Simulasi <span>pembayaran</span></h2>
-          <p>Pilih model, trim, skema, dan tenor untuk melihat angka yang tercantum pada tabel Hyundai Finance.</p>
+          <p>Pilih nama unit, model, skema, dan tenor untuk melihat angka yang tercantum pada tabel Hyundai Finance.</p>
         </div>
         <div class="simulation-card">
           <form id="simulationForm" novalidate>
@@ -126,8 +126,14 @@
               <div class="col-lg-7">
                 <div class="row g-3">
                   <div class="col-12">
-                    <label class="form-label" for="simulationCar">Pilih model &amp; trim</label>
-                    <select class="form-select" id="simulationCar" required></select>
+                    <label class="form-label" for="simulationUnit">Nama Unit</label>
+                    <select class="form-select" id="simulationUnit" required></select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="simulationModel">Model</label>
+                    <select class="form-select" id="simulationModel" required disabled>
+                      <option value="">Pilih nama unit terlebih dahulu</option>
+                    </select>
                   </div>
                   <div class="col-12">
                     <label class="form-label" for="simulationPrice">Harga kendaraan pada tabel (Rp)</label>
@@ -142,7 +148,7 @@
                   <div class="col-12">
                     <label class="form-label" for="simulationScheme">Skema pembayaran</label>
                     <select class="form-select" id="simulationScheme" required disabled>
-                      <option value="">Pilih model &amp; trim terlebih dahulu</option>
+                      <option value="">Pilih model terlebih dahulu</option>
                     </select>
                   </div>
                   <div class="col-12">
@@ -156,12 +162,14 @@
               <div class="col-lg-5">
                 <div class="simulation-result" aria-live="polite">
                   <span class="result-label">RINCIAN PEMBAYARAN</span>
-                  <div class="result-line"><span id="resultDownPaymentLabel">Total DP / TDP</span><strong id="resultDownPayment">-</strong></div>
+                  <div class="result-line"><span>TDP sebelum diskon</span><strong id="resultBaseDownPayment">-</strong></div>
+                  <div class="result-line"><span>Diskon</span><strong id="resultDiscount">-</strong></div>
+                  <div class="result-line"><span id="resultDownPaymentLabel">TDP setelah diskon</span><strong id="resultDownPayment">-</strong></div>
                   <div class="result-line"><span id="resultInstallmentLabel">Cicilan</span><strong id="resultInstallment">-</strong></div>
                   <div class="result-line"><span id="resultSettlementLabel">Pelunasan</span><strong id="resultSettlement">-</strong></div>
                   <div class="result-total"><span>Total pembayaran sesuai jadwal</span><strong id="resultTotal">-</strong></div>
                   <p id="simulationStatus" class="simulation-status mb-0">
-                    Pilih model dan trim untuk melihat skema yang tersedia.
+                    Pilih nama unit dan model untuk melihat skema yang tersedia.
                   </p>
                 </div>
               </div>
@@ -210,8 +218,25 @@
                   <select class="form-select" id="buyerCar" name="car" required></select>
                 </div>
                 <div class="col-md-6">
+                  <label class="form-label" for="buyerVariant">Tipe kendaraan</label>
+                  <select class="form-select" id="buyerVariant" name="variant" required disabled>
+                    <option value="">Pilih mobil terlebih dahulu</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
                   <label class="form-label" for="buyerColor">Warna kendaraan</label>
-                  <input class="form-control" id="buyerColor" name="color" placeholder="Warna pilihan Anda">
+                  <select class="form-select" id="buyerColor" name="color">
+                    <option value="">Pilih warna (opsional)</option>
+                    <option>Putih</option>
+                    <option>Hitam</option>
+                    <option>Silver</option>
+                    <option>Abu-abu</option>
+                    <option>Merah</option>
+                    <option>Biru</option>
+                    <option>Beige</option>
+                    <option>Hijau</option>
+                  </select>
+                  <small class="text-secondary">Pilihan warna mengikuti ketersediaan tiap model.</small>
                 </div>
                 <div class="col-md-6">
                   <label class="form-label" for="buyerPayment">Metode pembayaran</label>
