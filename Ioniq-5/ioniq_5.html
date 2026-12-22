@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="icon" type="image/png" sizes="512x512" href="../Img/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kenali Hyundai IONIQ 9 Calligraphy AWD: SUV listrik 6 penumpang dengan baterai 110,3 kWh, jarak tempuh NEDC 734 km, dan Hyundai SmartSense.">
+    <title>Hyundai IONIQ 9 | Hyundai Rancaekek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../home.css">
+    <style>
+        :root {
+            --ioniq-navy: #062d59;
+            --ioniq-blue: #00a6c8;
+            --ioniq-ink: #17191c;
+            --ioniq-muted: #69717a;
+            --ioniq-pale: #f3f5f7;
+        }
+        html { scroll-behavior: smooth; }
+        body { color: var(--ioniq-ink); background: #fff; }
+        .navbar.navbar-over-hero { background: rgba(8,24,42,.78)!important; backdrop-filter: blur(12px); }
+        .ioniq-hero { position:relative; height:min(790px,92vh); min-height:560px; overflow:hidden; color:#fff; background:#182630; }
+        .ioniq-hero::after { position:absolute; inset:0; content:""; background:linear-gradient(90deg,rgba(3,15,27,.78),rgba(3,15,27,.2) 75%),linear-gradient(0deg,rgba(3,15,27,.48),transparent 58%); }
+        .ioniq-hero img { width:100%; height:100%; object-fit:cover; object-position:center; }
+        .hero-content { position:absolute; z-index:1; top:50%; left:50%; width:100%; transform:translate(-50%,-50%); padding:5rem 0; }
+        .hero-kicker,.section-kicker { color:#45c6dc; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+        .hero-content h1 { margin:.6rem 0 1rem; font-size:clamp(3.2rem,8vw,6.8rem); font-weight:800; letter-spacing:-.06em; line-height:.96; }
+        .hero-content p { max-width:680px; color:rgba(255,255,255,.88); font-size:clamp(1rem,2vw,1.25rem); line-height:1.7; }
+        .btn-ioniq { --bs-btn-color:#fff; --bs-btn-bg:var(--ioniq-navy); --bs-btn-border-color:var(--ioniq-navy); --bs-btn-hover-color:#fff; --bs-btn-hover-bg:#0a417b; --bs-btn-hover-border-color:#0a417b; --bs-btn-padding-x:1.25rem; --bs-btn-padding-y:.8rem; font-weight:700; }
+        .btn-ioniq-outline { color:#fff; border-color:rgba(255,255,255,.7); font-weight:700; }
+        .btn-ioniq-outline:hover { color:var(--ioniq-navy); background:#fff; border-color:#fff; }
+        .ioniq-section { padding:clamp(3.5rem,7vw,6rem) 0; scroll-margin-top:84px; }
+        .ioniq-section.bg-soft { background:var(--ioniq-pale); }
+        .section-heading { max-width:820px; margin:0 auto 2.7rem; text-align:center; }
+        .section-heading h2 { margin:.55rem 0 .8rem; font-size:clamp(2rem,4vw,3.4rem); font-weight:800; letter-spacing:-.045em; }
+        .section-heading p { margin:0; color:var(--ioniq-muted); font-size:1.05rem; line-height:1.75; }
+        .quick-specs { position:relative; z-index:2; margin-top:-44px; }
+        .quick-specs-inner { padding:1.5rem; border:1px solid rgba(9,36,66,.08); border-radius:1.25rem; background:#fff; box-shadow:0 18px 50px rgba(6,27,49,.12); }
+        .quick-spec { height:100%; padding:.5rem 1rem; border-right:1px solid #e8ebee; }
+        .quick-spec:last-child { border:0; }
+        .quick-spec i { color:var(--ioniq-blue); font-size:1.35rem; }
+        .quick-spec strong { display:block; margin-top:.55rem; font-size:1.05rem; }
+        .quick-spec span { color:var(--ioniq-muted); font-size:.85rem; }
+        .info-card,.trim-card { height:100%; border:1px solid #e5e9ed; border-radius:1rem; background:#fff; }
+        .info-card { padding:1.6rem; }
+        .info-icon { display:grid; width:3rem; height:3rem; place-items:center; margin-bottom:1rem; border-radius:.9rem; color:var(--ioniq-navy); background:#e8f3f7; font-size:1.35rem; }
+        .info-card h3 { font-size:1.1rem; font-weight:800; }
+        .info-card p { margin:0; color:var(--ioniq-muted); line-height:1.65; }
+        .trim-card { overflow:hidden; }
+        .trim-card-head { padding:1.6rem; color:#fff; background:linear-gradient(135deg,#101820,#315064); }
+        .trim-card-head h3 { margin:.4rem 0 .2rem; font-size:1.7rem; font-weight:800; }
+        .trim-card-head p { margin:0; color:rgba(255,255,255,.82); }
+        .trim-label { color:rgba(255,255,255,.72); font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+        .trim-card .card-body { padding:1.5rem; }
+        .trim-card .card-body p { color:var(--ioniq-muted); line-height:1.7; }
+        .feature-image { width:100%; height:300px; object-fit:cover; border-radius:1rem; }
+        .table-shell { overflow:hidden; border:1px solid #e3e7eb; border-radius:1rem; background:#fff; box-shadow:0 8px 26px rgba(15,36,57,.04); }
+        .ioniq-table { min-width:760px; margin:0; }
+        .ioniq-table thead th { position:sticky; top:0; z-index:1; padding:.9rem .75rem; color:#fff; background:var(--ioniq-navy); font-size:.82rem; }
+        .ioniq-table td,.ioniq-table th { padding:.72rem .75rem; vertical-align:middle; }
+        .ioniq-table tbody th { min-width:300px; font-weight:600; }
+        .ioniq-table td { color:#37424c; }
+        .ioniq-table .category-row th { color:var(--ioniq-navy); background:#eaf0f5; font-size:.8rem; letter-spacing:.04em; text-transform:uppercase; }
+        .yes { color:#087c61!important; font-weight:800; }
+        .data-note { padding:1rem 1.2rem; border-left:4px solid var(--ioniq-blue); border-radius:.5rem; color:#47515a; background:#eef8fa; font-size:.9rem; }
+        .benefit-card { height:100%; padding:1.75rem; border-radius:1rem; color:#fff; background:linear-gradient(145deg,#092d54,#0b5782); }
+        .benefit-card i { color:#63d3e6; font-size:1.8rem; }
+        .benefit-card h3 { margin:1rem 0 .35rem; font-size:1.2rem; }
+        .benefit-card p { margin:.5rem 0 0; color:rgba(255,255,255,.78); }
+        .ioniq-footer { padding:2.5rem 0; color:#d7e0e8; background:#101c28; }
+        @media(max-width:767.98px) {
+            .ioniq-hero { height:min(700px,88vh); min-height:580px; }
+            .hero-content { padding-right:2.75rem; padding-left:2.75rem; }
+            .hero-content h1 { font-size:clamp(2.5rem,10vw,3.8rem); }
+            .quick-spec { padding:.7rem; border:0; }
+        }
+        @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navigasi utama">
+        <div class="container">
+            <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama"><span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-ioniq btn-sm" href="../Contact.html">Minta Penawaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="ioniq-hero" id="beranda" aria-label="Hyundai IONIQ 9">
+            <img src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/ioniq9/ioniq9-main-1920x1080.jpg" alt="Hyundai IONIQ 9 Calligraphy AWD" fetchpriority="high">
+            <div class="container hero-content">
+                <span class="hero-kicker">SUV listrik premium</span>
+                <h1>IONIQ 9</h1>
+                <p>Ruang yang membuat setiap perjalanan terasa lebih nyaman untuk dinikmati bersama, dengan kenyamanan menyeluruh bagi setiap penumpang di setiap baris.</p>
+                <div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-ioniq" href="#performa">Lihat performa</a><a class="btn btn-ioniq-outline" href="../Contact.html">Hubungi dealer</a></div>
+            </div>
+        </section>
+
+        <div class="container quick-specs" aria-label="Ringkasan IONIQ 9">
+            <div class="quick-specs-inner"><div class="row g-2">
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-lightning-charge"></i><strong>110,3 kWh</strong><span>Kapasitas baterai</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-speedometer2"></i><strong>427,7 PS</strong><span>Tenaga maksimum AWD</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-signpost-2"></i><strong>734 km</strong><span>Jarak tempuh NEDC*</span></div></div>
+                <div class="col-6 col-lg-3"><div class="quick-spec"><i class="bi bi-people"></i><strong>6 penumpang</strong><span>Konfigurasi kursi</span></div></div>
+            </div></div>
+        </div>
+
+        <section class="ioniq-section" id="kenyamanan">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Built to Belong</span><h2>Nyaman di setiap baris.</h2><p>IONIQ 9 menghadirkan kabin luas yang dirancang untuk dinikmati bersama. Baris kedua memiliki kursi individual yang dapat diputar, dengan konfigurasi power seat sebagai paket opsional.</p></div>
+                <div class="row g-4">
+                    <div class="col-lg-6"><img class="feature-image" src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/ioniq9/1278x760-ioniq9-2nd-row-power-seat.jpg" alt="Kursi baris kedua IONIQ 9" loading="lazy"><h3 class="h6 fw-bold mt-3">Kursi baris kedua swivel</h3><p class="text-secondary">Kursi individual dengan fungsi geser dan reclining manual.</p></div>
+                    <div class="col-lg-6"><img class="feature-image" src="https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/ioniq9/1278x760-ioniq9-digital-side-mirror.jpg" alt="Digital Side Mirror IONIQ 9" loading="lazy"><h3 class="h6 fw-bold mt-3">Digital Side Mirror</h3><p class="text-secondary">Spion digital dengan tampilan layar penuh.</p></div>
+                    <div class="col-md-6"><article class="info-card"><div class="info-icon"><i class="bi bi-person-arms-up"></i></div><h3>Ergo-motion Driver Seat</h3><p>Kursi pengemudi ergo-motion, kursi depan power dengan lumbar support dan Integrated Memory System.</p></article></div>
+                    <div class="col-md-6"><article class="info-card"><div class="info-icon"><i class="bi bi-usb-c"></i></div><h3>Kenyamanan di seluruh kabin</h3><p>Kursi depan dan belakang berpemanas serta berventilasi, kursi baris ketiga berpemanas, dan port USB-C 100W di semua baris.</p></article></div>
+                </div>
+                <p class="small text-secondary mt-4 mb-0">Konfigurasi 2nd-row Power Seat dengan relaxation function, power slide/recline, leg support, dan wing-out headrest merupakan paket opsional.</p>
+            </div>
+        </section>
+
+        <section class="ioniq-section bg-soft" id="performa">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Calligraphy AWD</span><h2>Jarak jauh. Pengisian cepat.</h2><p>Motor listrik di depan dan belakang menghasilkan performa all-wheel drive, didukung baterai berkapasitas besar.</p></div>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-lightning-charge"></i></div><h3>314,6 kW | 427,7 PS</h3><p>Tenaga maksimum motor listrik.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-arrow-repeat"></i></div><h3>700 Nm</h3><p>Torsi maksimum.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-battery-full"></i></div><h3>110,3 kWh</h3><p>Baterai lithium-ion tegangan tinggi.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-signpost-2"></i></div><h3>734 km</h3><p>Jarak tempuh berdasarkan pengujian NEDC*.</p></article></div>
+                </div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped ioniq-table">
+                        <thead><tr><th>Metode pengisian</th><th>Waktu pengisian</th><th>Rentang pengisian</th></tr></thead>
+                        <tbody>
+                            <tr><th>AC 11 kW standard charging</th><td>Sekitar 10 jam</td><td>10%–100%</td></tr>
+                            <tr><th>DC 50 kW fast charging</th><td>Sekitar 109 menit</td><td>10%–80%</td></tr>
+                            <tr><th>DC 350 kW ultra fast charging</th><td>Sekitar 24 menit</td><td>10%–80%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="data-note mt-3 mb-0">*Jarak tempuh diperoleh dari pengujian laboratorium NEDC. Hasil berkendara sebenarnya dapat berbeda tergantung gaya berkendara, jenis perjalanan, pengaturan kendaraan, kondisi baterai, penggunaan fitur, serta kondisi operasional dan lingkungan.</p>
+            </div>
+        </section>
+
+        <section class="ioniq-section" id="teknologi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai SmartSense</span><h2>Teknologi untuk perjalanan yang lebih tenang.</h2><p>Fitur bantuan berkendara membantu mendukung pengemudi. Pengemudi harus tetap waspada dan berkendara dengan hati-hati.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-shield-check"></i></div><h3>Bantuan berkendara</h3><p>Forward Collision-avoidance Assist 2 (FCA 2), Lane Keeping Assist (LKA-L/R), Lane Following Assist 2 (LFA 2), dan Smart Cruise Control with Stop &amp; Go.</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-car-front"></i></div><h3>Pemantauan titik buta</h3><p>Blind-spot Collision-avoidance Assist (BCA), Blind-spot View Monitor (BVM), dan Surround View Monitor (SVM).</p></article></div>
+                    <div class="col-md-6 col-lg-4"><article class="info-card"><div class="info-icon"><i class="bi bi-camera"></i></div><h3>Bantuan parkir</h3><p>Rear Cross-traffic Collision-avoidance Assist (RCCA), Parking Distance Warning depan/samping/belakang, dan Parking Collision-avoidance Assist (Reverse).</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ioniq-section bg-soft" id="bluelink">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai Bluelink</span><h2>Connect with your car.</h2><p>Nikmati layanan Hyundai Bluelink gratis selama 3 tahun pertama.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-shield-check"></i></div><h3>Safety</h3><p>Sistem keselamatan intuitif yang membantu melindungi Anda dalam kondisi darurat.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-bell"></i></div><h3>Alert Services</h3><p>Melindungi mobil saat jauh dari pengawasan dengan mengirimkan peringatan melalui aplikasi.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-clipboard2-check"></i></div><h3>Vehicle Management</h3><p>Notifikasi terintegrasi tentang perawatan mobil agar selalu dalam kondisi terbaik.</p></article></div>
+                    <div class="col-md-6 col-lg-3"><article class="info-card"><div class="info-icon"><i class="bi bi-phone"></i></div><h3>Remote Vehicle Control</h3><p>Kontrol mobil melalui smartphone, seperti mengatur suhu kabin serta membuka dan menutup kunci pintu.</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ioniq-section" id="equipment">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Equipment</span><h2>Kelengkapan Calligraphy AWD.</h2><p>Daftar fitur berikut merangkum kelengkapan yang tercantum pada brosur IONIQ 9.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped ioniq-table">
+                        <thead><tr><th>Kategori dan kelengkapan</th><th>Keterangan</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="2">Kapasitas tempat duduk</th></tr>
+                            <tr><th>6 penumpang</th><td class="yes">● Kursi individual baris kedua</td></tr>
+                            <tr><th>2nd-row Swiveling Seat</th><td>Kursi putar dengan fungsi geser dan reclining manual</td></tr>
+                            <tr><th>2nd-row Power Seat Configuration</th><td>Paket opsional: relaxation, power slide/recline, leg support, wing-out headrest</td></tr>
+                            <tr class="category-row"><th colspan="2">Interior</th></tr>
+                            <tr><th>Nappa Leather Seat</th><td class="yes">●</td></tr>
+                            <tr><th>Front Power Seats with Lumbar Support; Ergo-motion Driver Seat; Integrated Memory System</th><td class="yes">●</td></tr>
+                            <tr><th>Front Premium relaxation Comfort Seats</th><td class="yes">●</td></tr>
+                            <tr><th>Kursi depan dan belakang heated &amp; ventilated; kursi baris ketiga heated</th><td class="yes">●</td></tr>
+                            <tr><th>Center Console - Universal Island 2.0 dengan second row sliding tray; UV-C Center Console Storage</th><td class="yes">●</td></tr>
+                            <tr><th>Ambient Mood Lamp dan Metal Pedals</th><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="2">Infotainment dan konektivitas</th></tr>
+                            <tr><th>12,3 inci Full TFT LCD Touch Audio Display, AM/FM, Bluetooth, smartphone connectivity</th><td class="yes">●</td></tr>
+                            <tr><th>BOSE™ Premium Audio - 14 speaker dengan external amplifier; Active Noise Control-Road</th><td class="yes">●</td></tr>
+                            <tr><th>Apple CarPlay &amp; Android Auto; Bluelink™ connected car services</th><td class="yes">●</td></tr>
+                            <tr><th>100W USB Type-C baris pertama, kedua, dan ketiga; Wireless Charger</th><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="2">Keselamatan dan Hyundai SmartSense™</th></tr>
+                            <tr><th>ABS, BAS, EBD, DBC, HAC, MCB, TCS, TPMS High Line</th><td class="yes">●</td></tr>
+                            <tr><th>10 Airbags: depan, center depan, knee depan, side depan, curtain, side baris kedua</th><td class="yes">●</td></tr>
+                            <tr><th>Electric Parking Brake (EPB) with Auto Hold</th><td class="yes">●</td></tr>
+                            <tr><th>FCA 2; LKA-L/R; LFA 2; SCC with Stop &amp; Go</th><td class="yes">●</td></tr>
+                            <tr><th>BCA; RCCA; Surround View Monitor; Blind-spot View Monitor</th><td class="yes">●</td></tr>
+                            <tr><th>Parking Distance Warning (Forward/Side/Reverse); Parking Collision-avoidance Assist (Reverse)</th><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="2">Eksterior</th></tr>
+                            <tr><th>Small-Cube Projection LED Headlamps dengan Intelligent Front-lighting System; LED DRL Parametric Pixel</th><td class="yes">●</td></tr>
+                            <tr><th>LED Front Center Garnish Lamp; panoramic sunroof dengan power sunshade</th><td class="yes">●</td></tr>
+                            <tr><th>Side Mirror - Camera with Repeater Lamp; Auto Flush Door Handle</th><td class="yes">●</td></tr>
+                            <tr class="category-row"><th colspan="2">Kenyamanan</th></tr>
+                            <tr><th>Head-Up Display; 12,3 inci Full TFT LCD Panoramic Curved Display</th><td class="yes">●</td></tr>
+                            <tr><th>Solar windshield dan front door; privacy glass belakang; Smart Power Tailgate</th><td class="yes">●</td></tr>
+                            <tr><th>Digital Side Mirror dan Digital Center Mirror dengan full screen digital display</th><td class="yes">●</td></tr>
+                            <tr><th>Shift By Wire; paddle shifter regenerative braking 5 level (0, 1, 2, 3, i-PEDAL)</th><td class="yes">●</td></tr>
+                            <tr><th>Drive Mode Select Eco, Normal, Sport, My Drive Custom dengan Brake dan Terrain Mode</th><td class="yes">●</td></tr>
+                            <tr><th>Sliding Center Console; Vehicle to Load (V2L) indoor dan outdoor</th><td class="yes">●</td></tr>
+                            <tr><th>Dual Zone FATC depan; Single Zone FATC belakang</th><td class="yes">●</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="data-note mt-3 mb-0">Fitur dan perlengkapan dapat berbeda tergantung negara tempat kendaraan dipasarkan atau dibeli. Hubungi dealer resmi Hyundai untuk informasi lebih lanjut.</p>
+            </div>
+        </section>
+
+        <section class="ioniq-section bg-soft" id="spesifikasi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Specification</span><h2>Spesifikasi teknis.</h2><p>Dimensi, motor listrik, baterai, dan waktu pengisian Calligraphy AWD.</p></div>
+                <div class="table-responsive table-shell">
+                    <table class="table table-striped ioniq-table">
+                        <thead><tr><th>Spesifikasi</th><th>Calligraphy AWD</th></tr></thead>
+                        <tbody>
+                            <tr class="category-row"><th colspan="2">Dimensi interior dan bagasi</th></tr>
+                            <tr><th>Head room baris 1 / 2 / 3</th><td>1003 / 1000 / 1011 mm</td></tr>
+                            <tr><th>Leg room baris 1 / 2 / 3</th><td>1052 / 1086 / 813 mm</td></tr>
+                            <tr><th>Shoulder room baris 1 / 2 / 3</th><td>1560 / 1550 / 1398 mm</td></tr>
+                            <tr><th>Hip room baris 1 / 2 / 3</th><td>1494 / 1466 / 1059 mm</td></tr>
+                            <tr><th>Bagasi belakang VDA (minimum / maksimum)</th><td>338 / 908 L</td></tr>
+                            <tr><th>Bagasi depan (Front Trunk) VDA</th><td>52 L</td></tr>
+                            <tr class="category-row"><th colspan="2">Motor dan baterai</th></tr>
+                            <tr><th>Tipe motor</th><td>Permanent Magnet Synchronous Motor (PMSM)</td></tr>
+                            <tr><th>Konfigurasi</th><td>Motor depan + belakang, All Wheel Drive (AWD)</td></tr>
+                            <tr><th>Tenaga maksimum / torsi maksimum</th><td>314,6 kW | 427,7 PS / 700 Nm</td></tr>
+                            <tr><th>Baterai tegangan tinggi</th><td>Lithium-ion, 110,3 kWh</td></tr>
+                            <tr><th>Transmisi; rasio gigi depan / belakang</th><td>Single speed reduction gear; 10,65 / 13,16</td></tr>
+                            <tr class="category-row"><th colspan="2">Suspensi dan roda</th></tr>
+                            <tr><th>Suspensi depan</th><td>MacPherson Strut + Dual Lower Arm Type</td></tr>
+                            <tr><th>Suspensi belakang</th><td>5 Multi-Link Type Suspension, Self-leveling Dampers</td></tr>
+                            <tr><th>Dimensi roda / ukuran ban</th><td>9.0J x 21 inci / 285/45R21</td></tr>
+                            <tr><th>Ban serep</th><td>Temporary Mobility Kit (TMK)</td></tr>
+                            <tr class="category-row"><th colspan="2">Performa dan pengisian</th></tr>
+                            <tr><th>Jarak tempuh listrik (NEDC)</th><td>734 km</td></tr>
+                            <tr><th>Pengisian AC 11 kW (10–100%)</th><td>Sekitar 10 jam</td></tr>
+                            <tr><th>Pengisian DC 50 kW (10–80%)</th><td>Sekitar 109 menit</td></tr>
+                            <tr><th>Pengisian DC 350 kW (10–80%)</th><td>Sekitar 24 menit</td></tr>
+                            <tr class="category-row"><th colspan="2">Dimensi eksterior</th></tr>
+                            <tr><th>Panjang keseluruhan x lebar x tinggi</th><td>5060 x 1980 x 1790 mm</td></tr>
+                            <tr><th>Jarak sumbu roda / ground clearance</th><td>3130 mm / 174 mm</td></tr>
+                            <tr><th>Wheel tread depan / belakang</th><td>1692 / 1703,8 mm</td></tr>
+                            <tr class="category-row"><th colspan="2">Warna</th></tr>
+                            <tr><th>Warna eksterior</th><td>Abyss Black Pearl; Nocturn Gray Matte; Serenity White Pearl; Celadon Gray Matte</td></tr>
+                            <tr><th>Warna interior</th><td>Obsidian Black Nappa Leather (NNB)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="row g-3 mt-4">
+                    <div class="col-md-4"><article class="info-card"><span class="section-kicker">Garansi kendaraan</span><h3 class="h4 fw-bold mt-2">3 tahun / 100.000 km</h3><p>Mana yang tercapai terlebih dahulu.</p></article></div>
+                    <div class="col-md-4"><article class="info-card"><span class="section-kicker">Gratis servis berkala</span><h3 class="h4 fw-bold mt-2">3+1 tahun / 60.000 km</h3><p>Jasa dan suku cadang, mana yang tercapai terlebih dahulu.</p></article></div>
+                    <div class="col-md-4"><article class="info-card"><span class="section-kicker">Garansi baterai HV</span><h3 class="h4 fw-bold mt-2">8 tahun / 160.000 km</h3><p>Mana yang tercapai terlebih dahulu.</p></article></div>
+                </div>
+                <p class="small text-secondary mt-3 mb-0">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan. Warna pada brosur dapat sedikit berbeda dari aslinya.</p>
+            </div>
+        </section>
+
+        <section class="ioniq-section" id="hubungi">
+            <div class="container">
+                <div class="section-heading"><span class="section-kicker">Hyundai Rancaekek</span><h2>Kenali IONIQ 9 lebih dekat.</h2><p>Hubungi tim Hyundai Rancaekek untuk informasi ketersediaan dan penawaran terbaru.</p><a class="btn btn-ioniq mt-4" href="../Contact.html">Hubungi kami <i class="bi bi-arrow-right ms-2"></i></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="ioniq-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div><strong>Hyundai Rancaekek</strong><div class="small">Informasi dirangkum dari brosur Hyundai IONIQ 9, Juli 2026.</div></div>
+            <div class="small">Spesifikasi dan kelengkapan dapat berubah tanpa pemberitahuan.</div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.querySelector(".navbar");
+        const hero = document.querySelector(".ioniq-hero");
+        function updateNavbarBackdrop() {
+            navbar.classList.toggle("navbar-over-hero", hero.getBoundingClientRect().bottom > navbar.offsetHeight);
+        }
+        window.addEventListener("scroll", updateNavbarBackdrop, { passive:true });
+        window.addEventListener("resize", updateNavbarBackdrop);
+        updateNavbarBackdrop();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
