@@ -1,0 +1,21 @@
+.quote-modal .modal-content { overflow:hidden; border:0; border-radius:1.25rem; box-shadow:0 24px 70px rgba(8,28,48,.24); }
+.quote-modal .modal-header { padding:1.25rem 1.5rem; border:0; }
+.quote-modal .modal-title { color:#062d59; font-weight:800; }
+.quote-aside { height:100%; padding:2rem; color:#fff; background:linear-gradient(155deg,#062d59,#087b9d); }
+.quote-aside .quote-icon { display:grid; width:3.25rem; height:3.25rem; place-items:center; margin-bottom:1.5rem; border:1px solid rgba(255,255,255,.25); border-radius:1rem; color:#6ee0f0; background:rgba(255,255,255,.1); font-size:1.5rem; }
+.quote-kicker { color:#45c6dc; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+.quote-aside h3 { font-size:1.65rem; font-weight:800; }
+.quote-aside p,.quote-aside li { color:rgba(255,255,255,.82); line-height:1.65; }
+.quote-aside ul { padding-left:1.2rem; }
+.quote-form-wrap { padding:1.5rem; }
+.quote-form-wrap .form-label { color:#263746; font-size:.9rem; font-weight:700; }
+.quote-form-wrap .form-control,.quote-form-wrap .form-select { min-height:46px; border-color:#dce4ea; border-radius:.7rem; }
+.quote-form-wrap .form-control:focus,.quote-form-wrap .form-select:focus { border-color:#00a6c8; box-shadow:0 0 0 .2rem rgba(0,166,200,.14); }
+.quote-form-wrap textarea.form-control { min-height:90px; }
+.quote-submit { width:100%; min-height:48px; border:0; border-radius:.75rem; color:#fff; background:#16845b; font-weight:800; }
+.quote-submit:hover { color:#fff; background:#116c4a; }
+.quote-privacy { color:#6b7782; font-size:.78rem; line-height:1.5; }
+@media(max-width:767.98px) {
+    .quote-aside { padding:1.5rem; }
+    .quote-aside ul { margin-bottom:0; }
+}
