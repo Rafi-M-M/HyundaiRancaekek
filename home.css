@@ -10,34 +10,49 @@
 
     /* Navbar */
     .navbar { background: var(--dark) !important; min-height: 72px; }
-    .navbar-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 1.25rem; color: #fff !important; }
+    .navbar-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; color: #fff !important; }
     .navbar-brand .logo { display: inline-flex; align-items: center; }
     .navbar-brand .logo img {
-      width: 160px;
-      height: 42px;
+      width: 96px;
+      height: 44px;
       object-fit: contain;
     }
+    .navbar-brand .brand-name { color: #fff; font-size: .98rem; line-height: 1.15; white-space: nowrap; }
     .navbar-brand span { color: var(--primary); }
     .nav-link { color: #ddd !important; font-weight: 500; padding: 0.5rem 0.75rem !important; }
     .nav-link:hover, .nav-link.active { color: #fff !important; }
 
+    .navbar-mobile-menu {
+      --bs-offcanvas-width: min(86vw, 360px);
+      --bs-offcanvas-bg: var(--dark);
+      --bs-offcanvas-color: #fff;
+    }
+    .navbar-mobile-menu .offcanvas-title { color: #fff; font-weight: 700; }
+    .navbar-mobile-menu .btn-close { filter: invert(1) grayscale(100%); }
+    .navbar-mobile-menu .offcanvas-body { align-items: center; }
+
     @media (max-width: 991.98px) {
-      .navbar-collapse {
-        padding: 12px 0;
+      .navbar > .container { flex-wrap: nowrap; }
+      .navbar-mobile-menu {
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: -1rem 0 2.5rem rgba(0, 0, 0, 0.2);
       }
+      .navbar-brand { gap: 8px; }
+      .navbar-brand .logo img { width: 64px; height: 40px; }
+      .navbar-brand .brand-name { font-size: 0.9rem; }
+      .navbar-mobile-menu .offcanvas-header { padding: 1.25rem 1.25rem 0.9rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+      .navbar-mobile-menu .offcanvas-body { align-items: stretch; padding: 1rem 1.25rem; }
       .navbar-nav {
-        gap: 2px;
+        gap: 4px;
       }
       .nav-link {
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 0.5rem;
+        padding: 0.75rem 1rem !important;
       }
-      .navbar-brand {
-        font-size: 1.1rem;
+      .nav-link:hover, .nav-link.active {
+        background: rgba(255, 255, 255, 0.1);
       }
-      .navbar-brand .logo img {
-        width: 140px;
-        height: 37px;
-      }
+      .navbar-mobile-menu .nav-item .btn { display: flex; justify-content: center; margin-top: 0.5rem; }
     }
 
     /* Hero */

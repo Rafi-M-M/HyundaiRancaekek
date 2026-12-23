@@ -523,22 +523,28 @@
         <div class="container">
             <a class="navbar-brand" href="../home.html" aria-label="Hyundai Rancaekek, halaman utama">
                 <span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span>
+                <span class="brand-name">Hyundai Rancaekek</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu"
                 aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
-                    <li class="nav-item ms-lg-2"><a class="btn btn-creta btn-sm" href="#quoteModal" data-bs-toggle="modal" data-model="Hyundai CRETA" aria-controls="quoteModal">Minta
-                            Penawaran</a></li>
-                </ul>
+            <div class="offcanvas offcanvas-lg offcanvas-end navbar-mobile-menu" tabindex="-1" id="navMenu" aria-labelledby="navMenuLabel">
+                <div class="offcanvas-header d-lg-none">
+                    <h5 class="offcanvas-title" id="navMenuLabel">Menu Navigasi</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup navigasi"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="../home.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="../Tipe_mobil.html">Tipe Mobil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Harga.html">Harga</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Info_dan_Promo.html">Info &amp; Promo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../beli.html">Beli Mobil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Contact.html">Kontak</a></li>
+                        <li class="nav-item ms-lg-2"><a class="btn btn-creta btn-sm" href="#quoteModal" data-bs-toggle="modal" data-model="Hyundai CRETA" aria-controls="quoteModal">Minta Penawaran</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
     </nav>
