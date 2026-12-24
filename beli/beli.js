@@ -290,7 +290,7 @@ function renderCatalog() {
             <button type="button" class="btn btn-car-details rounded-pill" data-car-details="${car.id}"
               data-bs-toggle="modal" data-bs-target="#carDetailsModal">Lihat Detail</button>
             <a class="btn btn-buy-primary rounded-pill" data-whatsapp-link
-              data-whatsapp-message="${escapeHtml(`Halo Hyundai Rancaekek, saya ingin bertanya tentang ${car.name}.`)}"
+              data-whatsapp-message="${escapeHtml(`Halo Rafi, saya ingin bertanya tentang ${car.name}.`)}"
               href="https://wa.me/${dealerData.whatsapp}">Tanya Sales</a>
           </div>
         </div>

@@ -84,7 +84,7 @@
 
         const formData = new FormData(form);
         const message = [
-            "Halo Hyundai Rancaekek, saya ingin meminta penawaran.",
+            "Halo Rafi, saya ingin meminta penawaran.",
             `Nama: ${formData.get("name")}`,
             `Nomor WhatsApp: ${formData.get("phone")}`,
             `Model: ${formData.get("model")}`,
