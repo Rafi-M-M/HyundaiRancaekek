@@ -1,0 +1,35 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.auth.token.firebase.sign_in_provider == 'anonymous'
+        && request.resource.data.keys().hasOnly([
+          'name', 'unit', 'type', 'origin', 'experience', 'createdAt'
+        ])
+        && request.resource.data.keys().hasAll([
+          'name', 'unit', 'type', 'origin', 'experience', 'createdAt'
+        ])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.unit in [
+          'CRETA', 'STARGAZER', 'SANTA FE', 'STARIA', 'IONIQ 5', 'IONIQ 9',
+          'Model Hyundai lainnya'
+        ]
+        && request.resource.data.type is string
+        && request.resource.data.type.size() > 0
+        && request.resource.data.type.size() <= 80
+        && request.resource.data.origin is string
+        && request.resource.data.origin.size() > 0
+        && request.resource.data.origin.size() <= 100
+        && request.resource.data.experience is string
+        && request.resource.data.experience.size() >= 10
+        && request.resource.data.experience.size() <= 1200
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

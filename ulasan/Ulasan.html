@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bagikan pengalaman Anda menggunakan mobil Hyundai bersama Hyundai Rancaekek.">
+  <title>Ulasan Pengguna | Hyundai Rancaekek</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="../Img/favicon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="../home/home.css">
+  <link rel="stylesheet" href="ulasan.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <span class="logo"><img src="../Img/Logo.jpeg" alt="Logo Hyundai Rancaekek"></span>
+        <span class="brand-name">Hyundai Rancaekek</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-lg offcanvas-end navbar-mobile-menu" tabindex="-1" id="navMenu"
+        aria-labelledby="navMenuLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5" id="navMenuLabel">Menu Navigasi</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup navigasi"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../tipe-mobil/Tipe_mobil.html">Tipe Mobil</a></li>
+            <li class="nav-item"><a class="nav-link" href="../harga/Harga.html">Harga</a></li>
+            <li class="nav-item"><a class="nav-link" href="../info-promo/Info_dan_Promo.html">Info &amp; Promo</a></li>
+            <li class="nav-item"><a class="nav-link" href="../beli/beli.html">Beli Mobil</a></li>
+            <li class="nav-item"><a class="nav-link active" href="Ulasan.html" aria-current="page">Ulasan</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="review-hero">
+    <div class="container">
+      <span class="review-kicker">Cerita Pengguna Hyundai</span>
+      <h1 class="display-5 fw-bold mt-2">Bagikan pengalaman Anda</h1>
+      <p class="mb-0">Ceritakan unit yang digunakan dan pengalaman Anda untuk membantu calon pemilik Hyundai lainnya.</p>
+    </div>
+  </header>
+
+  <main class="container review-main py-5">
+    <div class="row g-4 align-items-start">
+      <section class="col-lg-5" aria-labelledby="formTitle">
+        <div class="review-panel">
+          <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+            <div>
+              <span class="review-label">ULASAN ANDA</span>
+              <h2 class="h3 fw-bold mt-2 mb-1" id="formTitle">Tulis ulasan</h2>
+            </div>
+            <i class="bi bi-chat-heart review-heading-icon" aria-hidden="true"></i>
+          </div>
+          <!-- <p class="text-secondary">Isi nama yang ingin ditampilkan. Anda tidak perlu masuk dengan akun Google.</p> -->
+
+          <!-- <div id="pageStatus" class="alert alert-info" role="status" aria-live="polite">
+            Fitur ulasan perlu dikonfigurasi dengan Firebase sebelum dapat digunakan.
+          </div> -->
+
+          <form id="reviewForm">
+            <fieldset id="reviewFields" disabled>
+              <div class="mb-3">
+                <label class="form-label" for="reviewName">Nama</label>
+                <input class="form-control" id="reviewName" name="name" type="text" maxlength="100"
+                  autocomplete="name" placeholder="Masukkan nama Anda" required>
+                <div class="form-text">Nama ditampilkan sesuai yang Anda isi dan tidak diverifikasi.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="reviewUnit">Unit Hyundai</label>
+                <select class="form-select" id="reviewUnit" name="unit" required>
+                  <option value="" selected disabled>Pilih unit</option>
+                  <option>CRETA</option>
+                  <option>STARGAZER</option>
+                  <option>SANTA FE</option>
+                  <option>STARIA</option>
+                  <option>IONIQ 5</option>
+                  <option>IONIQ 9</option>
+                  <option>Model Hyundai lainnya</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="reviewType">Tipe / varian</label>
+                <input class="form-control" id="reviewType" name="type" type="text" maxlength="80"
+                  placeholder="Contoh: Prime IVT" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="reviewOrigin">Asal</label>
+                <input class="form-control" id="reviewOrigin" name="origin" type="text" maxlength="100"
+                  autocomplete="address-level2" placeholder="Contoh: Rancaekek, Kabupaten Bandung" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="reviewExperience">Pengalaman menggunakan Hyundai</label>
+                <textarea class="form-control" id="reviewExperience" name="experience" rows="5" minlength="10"
+                  maxlength="1200" placeholder="Ceritakan pengalaman Anda..." required></textarea>
+                <div class="form-text">Maksimal 1.200 karakter.</div>
+              </div>
+              <div class="form-check mb-3">
+                <input class="form-check-input" id="reviewConsent" name="consent" type="checkbox" required>
+                <label class="form-check-label small" for="reviewConsent">
+                  Saya setuju nama, asal, dan ulasan ini ditampilkan secara publik.
+                </label>
+              </div>
+              <button class="btn btn-review-submit w-100" id="submitReviewButton" type="submit">
+                <i class="bi bi-send me-2" aria-hidden="true"></i>Kirim ulasan
+              </button>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+
+      <section class="col-lg-7" aria-labelledby="reviewsTitle">
+        <div class="d-flex justify-content-between align-items-end gap-3 mb-3">
+          <div>
+            <span class="review-label">DARI PEMILIK HYUNDAI</span>
+            <h2 class="h3 fw-bold mt-2 mb-0" id="reviewsTitle">Ulasan pengguna</h2>
+          </div>
+          <span class="badge rounded-pill text-bg-light" id="reviewCount">0 ulasan</span>
+        </div>
+        <div id="reviewsList" class="review-list" aria-live="polite">
+          <div class="review-empty">
+            <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+            <p class="mb-0">Ulasan akan muncul di sini setelah Firebase dikonfigurasi.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="buy-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hyundai Rancaekek</span>
+        <a href="../index.html">Kembali ke halaman utama</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="ulasan.js"></script>
+</body>
+
+</html>
